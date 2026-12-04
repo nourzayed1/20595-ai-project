@@ -517,6 +517,13 @@ coverage. In the Data Engineer samples only `sql` and `python` are in the top 10
 denominator grows while the matched count stays at 2, or rises to 3 once. This is a
 property of the metric, not evidence that the profile became weaker.
 
+The score gives every selected skill equal weight. Listing frequency decides which skills
+enter the top K, but once inside, `sql` and `oracle` count the same. The dataset records
+what was listed, not which skills employers treat as essential or how much weight they
+give each one. The score can therefore overstate a match when a profile covers mostly
+lower-priority skills, and understate it when a profile covers the skills employers value
+most. This is a limitation of the metric, not a change to the calculation.
+
 ### What the fresh run found
 
 `handover/D_comparison_template.md` compares the guided run above with the independent
