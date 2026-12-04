@@ -1,0 +1,27 @@
+check_id,check,scope,expected,actual,pass,note
+C01,raw dataset hash unchanged,data/raw/data_jobs.csv,635241ed09ccee18bdae1f83b45f26d6759e0aa2513c529f6190e9054062436c,635241ed09ccee18bdae1f83b45f26d6759e0aa2513c529f6190e9054062436c,True,compared with results/00_manifest.json
+C02,New York usable posting count calculated,example_ny,count from common.filter_sample audit,2722,True,"calculated in this run; 2,722 is the observed value"
+C03,New York count agrees with a second filter path,example_ny,2722,2722,True,"same common.py primitives, separate explicit filter chain"
+C04,"denominator == min(K, distinct_skills)",all 21 result rows,0 mismatches,0,True,
+C05-example_ny,sample constant across K,example_ny,"1 n_usable, 1 distinct count, 1 posting-ID signature","[2722], [155], 1 signature(s)",True,signature 5f6e38b26ae1...
+C05-da_us,sample constant across K,da_us,"1 n_usable, 1 distinct count, 1 posting-ID signature","[52611], [214], 1 signature(s)",True,signature f033268516c6...
+C05-da_in,sample constant across K,da_in,"1 n_usable, 1 distinct count, 1 posting-ID signature","[4064], [175], 1 signature(s)",True,signature 07bd36ea577d...
+C05-de_us,sample constant across K,de_us,"1 n_usable, 1 distinct count, 1 posting-ID signature","[26871], [216], 1 signature(s)",True,signature 3cfa362138e9...
+C05-de_in,sample constant across K,de_in,"1 n_usable, 1 distinct count, 1 posting-ID signature","[16152], [206], 1 signature(s)",True,signature d01ad345e905...
+C05-ba_us,sample constant across K,ba_us,"1 n_usable, 1 distinct count, 1 posting-ID signature","[5628], [161], 1 signature(s)",True,signature 26380bc6953c...
+C05-ba_in,sample constant across K,ba_in,"1 n_usable, 1 distinct count, 1 posting-ID signature","[1187], [149], 1 signature(s)",True,signature a72ab68ae74d...
+C06,coverage == 100 * matched_n / denominator,all result rows with a score,0 mismatches,0,True,
+C07,matched_n + unstated_n == denominator,all 21 result rows,0 mismatches,0,True,
+C08,every matched skill is in the stated profile,all 21 result rows,0 mismatches,0,True,
+C09,"rating matches codebook bands (80/60/40, unrounded score)",all 21 result rows,0 mismatches,0,True,
+C10,displayed coverage stays inside the rating band,all scored rows,0 mismatches,0,True,
+C11,top-K set follows frequency desc then skill name asc,all 21 result rows,0 mismatches,0,True,
+C12,"K values are exactly 5, 10 and 15",all result rows,"[5, 10, 15]","[5, 10, 15]",True,
+C13,one row per sample per K,top_k_results.csv,21,21,True,
+C14,every fixed sample meets the 30-usable-posting minimum,support_counts.csv,0 samples below 30,0 samples below 30,True,no score is suppressed in this run
+C15,no score is reported below 30 usable postings,all result rows,0 violations,0,True,
+C16,support_counts usable counts match top_k_results,all 7 samples,0 mismatches,0,True,
+C17,remote/unspecified postings excluded (include_remote=False),all 7 usable samples,0 unspecified/remote rows inside any usable sample,0 rows,True,"21,325 unspecified rows were classified and excluded before scoring"
+C18,no un-normalised alias variant appears in any sample,all 7 samples,0 variants,0,True,
+C19,K-boundary tie flag matches the posting counts,all 21 result rows,0 mismatches,0,True,
+C20,distinct_skills >= denominator,all 21 result rows,0 violations,0,True,

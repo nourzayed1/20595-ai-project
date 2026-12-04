@@ -1,0 +1,3 @@
+column,non_null,missing,missing_pct,median,mean,min,max
+salary_year_avg,22003,763738,97.2,115000.0,123286.27,15000.0,960000.0
+salary_hour_avg,10662,775079,98.64,45.97999954223633,47.02,8.0,391.0

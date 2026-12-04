@@ -1,0 +1,18 @@
+column,dtype,non_null,missing,missing_pct,n_unique,example_values
+job_title_short,str,785741,0,0.0,10,Senior Data Engineer | Data Analyst | Data Engineer
+job_title,str,785740,1,0.0,234673,"Senior Clinical Data Engineer / Principal Clinical Data Engi | Data Analyst | Data Engineer/Scientist/Analyst, Mid or Senior (m/f/x)"
+job_location,str,784696,1045,0.13,17217,"Watertown, CT | Guadalajara, Jalisco, Mexico | Berlin, Germany"
+job_via,str,785733,8,0.0,7903,via Work Nearby | via BeBee México | via LinkedIn
+job_schedule_type,str,773074,12667,1.61,47,Full-time | Full-time | Full-time
+job_work_from_home,bool,785741,0,0.0,2,False | False | False
+search_location,str,785741,0,0.0,173,"Texas, United States | Mexico | Germany"
+job_posted_date,str,785741,0,0.0,607192,2023-06-16 13:44:15 | 2023-01-14 13:18:07 | 2023-10-10 13:14:55
+job_no_degree_mention,bool,785741,0,0.0,2,False | False | False
+job_health_insurance,bool,785741,0,0.0,2,False | False | False
+job_country,str,785692,49,0.01,160,United States | Mexico | Germany
+salary_rate,str,33067,752674,95.79,5,year | hour | hour
+salary_year_avg,float64,22003,763738,97.2,2702,109500.0 | 140000.0 | 120000.0
+salary_hour_avg,float64,10662,775079,98.64,1184,97.5 | 72.5 | 88.0
+company_name,str,785723,18,0.0,139982,Boehringer Ingelheim | Hewlett Packard Enterprise | ALPHA Augmented Services
+job_skills,str,668704,117037,14.9,177562,"['r', 'python', 'sql', 'nosql', 'power bi', 'tableau'] | ['python', 'sql', 'c#', 'azure', 'airflow', 'dax', 'docker', | ['python', 'c++', 'java', 'matlab', 'aws', 'tensorflow', 'ke"
+job_type_skills,str,668704,117037,14.9,177562,"{'analyst_tools': ['power bi', 'tableau'], 'programming': [' | {'analyst_tools': ['dax'], 'cloud': ['azure'], 'libraries':  | {'cloud': ['aws'], 'libraries': ['tensorflow', 'keras', 'pyt"

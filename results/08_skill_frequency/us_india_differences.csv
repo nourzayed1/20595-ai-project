@@ -1,0 +1,37 @@
+role,skill,us_postings,us_pct,india_postings,india_pct,difference_pp,top10_us,top10_in
+Data Analyst,python,16778,31.89,1816,44.69,-12.8,True,True
+Data Analyst,word,7154,13.6,254,6.25,7.35,True,False
+Data Analyst,azure,2591,4.92,435,10.7,-5.78,False,True
+Data Analyst,power bi,10669,20.28,1047,25.76,-5.48,True,True
+Data Analyst,excel,25245,47.98,1735,42.69,5.29,True,True
+Data Analyst,powerpoint,6672,12.68,329,8.1,4.58,True,True
+Data Analyst,sql,31252,59.4,2576,63.39,-3.99,True,True
+Data Analyst,aws,3013,5.73,369,9.08,-3.35,False,True
+Data Analyst,sas,6084,11.56,358,8.81,2.75,True,True
+Data Analyst,oracle,4745,9.02,286,7.04,1.98,True,False
+Data Analyst,r,10661,20.26,811,19.96,0.3,True,True
+Data Analyst,tableau,17553,33.36,1350,33.22,0.14,True,True
+Data Engineer,snowflake,6496,24.17,2782,17.22,6.95,True,False
+Data Engineer,aws,12082,44.96,6226,38.55,6.41,True,True
+Data Engineer,spark,9168,34.12,6504,40.27,-6.15,True,True
+Data Engineer,azure,9056,33.7,6123,37.91,-4.21,True,True
+Data Engineer,python,18326,68.2,10377,64.25,3.95,True,True
+Data Engineer,java,6973,25.95,3650,22.6,3.35,True,True
+Data Engineer,databricks,4489,16.71,3224,19.96,-3.25,False,True
+Data Engineer,hadoop,5415,20.15,3639,22.53,-2.38,True,True
+Data Engineer,scala,5074,18.88,3334,20.64,-1.76,True,True
+Data Engineer,sql,19218,71.52,11704,72.46,-0.94,True,True
+Data Engineer,kafka,5164,19.22,3153,19.52,-0.3,True,True
+Business Analyst,tableau,2006,35.64,338,28.48,7.16,True,True
+Business Analyst,word,815,14.48,87,7.33,7.15,True,False
+Business Analyst,excel,2878,51.14,528,44.48,6.66,True,True
+Business Analyst,powerpoint,972,17.27,142,11.96,5.31,True,True
+Business Analyst,azure,327,5.81,117,9.86,-4.05,False,True
+Business Analyst,sql,3228,57.36,635,53.5,3.86,True,True
+Business Analyst,python,1287,22.87,315,26.54,-3.67,True,True
+Business Analyst,power bi,1418,25.2,258,21.74,3.46,True,True
+Business Analyst,sas,487,8.65,73,6.15,2.5,True,False
+Business Analyst,r,856,15.21,151,12.72,2.49,True,True
+Business Analyst,sap,462,8.21,89,7.5,0.71,True,False
+Business Analyst,flow,441,7.84,96,8.09,-0.25,False,True
+Business Analyst,oracle,452,8.03,98,8.26,-0.23,False,True

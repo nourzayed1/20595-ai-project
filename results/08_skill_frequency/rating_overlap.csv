@@ -1,0 +1,8 @@
+rating_k10,group_a,group_b,shared_top10,top10_only_a,top10_only_b,shared_recommendations,recs_only_a,recs_only_b
+Good,ba_in,ba_us,7,azure|flow|oracle,sap|sas|word,2,alteryx|azure|flow,sap|sas|word
+Good,ba_in,da_in,8,flow|oracle,aws|sas,2,alteryx|flow|oracle,aws|sas|spark
+Good,ba_in,da_us,8,azure|flow,sas|word,2,alteryx|azure|flow,sas|sql server|word
+Good,ba_us,da_in,8,sap|word,aws|azure,2,oracle|sap|word,aws|azure|spark
+Good,ba_us,da_us,9,sap,oracle,4,sap,sql server
+Good,da_in,da_us,8,aws|azure,oracle|word,2,aws|azure|spark,oracle|sql server|word
+Low,de_in,de_us,9,databricks,snowflake,4,hadoop,snowflake

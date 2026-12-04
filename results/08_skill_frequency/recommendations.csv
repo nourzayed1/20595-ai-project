@@ -1,0 +1,7 @@
+group_id,role,country,rating_k10,coverage_pct_k10,recommendations,n_recommendations,recs_same_across_k,source
+da_us,Data Analyst,United States,Good,60.0,word|powerpoint|sas|oracle|sql server,5,True,results/06_sensitivity/top_k_results.csv (k=10)
+da_in,Data Analyst,India,Good,60.0,azure|aws|sas|powerpoint|spark,5,True,results/06_sensitivity/top_k_results.csv (k=10)
+de_us,Data Engineer,United States,Low,20.0,aws|spark|azure|java|snowflake,5,True,results/06_sensitivity/top_k_results.csv (k=10)
+de_in,Data Engineer,India,Low,20.0,spark|aws|azure|java|hadoop,5,True,results/06_sensitivity/top_k_results.csv (k=10)
+ba_us,Business Analyst,United States,Good,60.0,powerpoint|word|sas|sap|oracle,5,True,results/06_sensitivity/top_k_results.csv (k=10)
+ba_in,Business Analyst,India,Good,60.0,powerpoint|azure|oracle|flow|alteryx,5,True,results/06_sensitivity/top_k_results.csv (k=10)

@@ -1,0 +1,3 @@
+check,n_rows,pct_of_all
+exact duplicate rows (all 17 columns),101,0.01
+duplicate title+company+location+posted_date,844,0.11

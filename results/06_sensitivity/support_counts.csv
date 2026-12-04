@@ -1,0 +1,25 @@
+role,country,role_postings,country_label_postings,excluded_location,usable,distinct_skills,meets_minimum,selected,note
+Data Analyst,United States,196050,67814,8,52611,214,True,True,
+Data Analyst,India,196050,6116,0,4064,175,True,True,
+Data Analyst,United Kingdom,196050,10482,0,7396,161,True,False,
+Data Analyst,France,196050,13803,0,10768,177,True,False,
+Data Analyst,Germany,196050,7131,0,5053,164,True,False,
+Data Analyst,Spain,196050,5176,0,4021,170,True,False,
+Data Analyst,Singapore,196050,6631,0,5793,160,True,False,
+Data Analyst,Sudan,196050,1784,1294,165,93,True,False,label unreliable: US city/state locations appear under this label (data/README.md); not selected
+Data Engineer,United States,186216,35080,4,26871,216,True,True,
+Data Engineer,India,186216,19059,0,16152,206,True,True,
+Data Engineer,United Kingdom,186216,11806,0,9414,185,True,False,
+Data Engineer,France,186216,10936,0,9251,185,True,False,
+Data Engineer,Germany,186216,6675,0,5193,186,True,False,
+Data Engineer,Spain,186216,6740,0,5137,176,True,False,
+Data Engineer,Singapore,186216,5788,0,5123,172,True,False,
+Data Engineer,Sudan,186216,6195,4835,180,109,True,False,label unreliable: US city/state locations appear under this label (data/README.md); not selected
+Business Analyst,United States,49053,7382,1,5628,161,True,True,
+Business Analyst,India,49053,1887,0,1187,149,True,True,
+Business Analyst,United Kingdom,49053,827,0,568,97,True,False,
+Business Analyst,France,49053,738,0,513,124,True,False,
+Business Analyst,Germany,49053,817,0,594,106,True,False,
+Business Analyst,Spain,49053,1505,0,1082,151,True,False,
+Business Analyst,Singapore,49053,1956,0,1591,133,True,False,
+Business Analyst,Sudan,49053,754,569,115,64,True,False,label unreliable: US city/state locations appear under this label (data/README.md); not selected

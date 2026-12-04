@@ -1,0 +1,13 @@
+{
+  "source_name": "Luke Barousse - Data Jobs Dataset (2023)",
+  "source_url": "https://huggingface.co/datasets/lukebarousse/data_jobs",
+  "raw_path": "data/raw/data_jobs.csv",
+  "raw_bytes": 231152089,
+  "raw_sha256": "635241ed09ccee18bdae1f83b45f26d6759e0aa2513c529f6190e9054062436c",
+  "n_data_rows": 785741,
+  "n_columns": 17,
+  "original_path_checked": "/Users/nourzayed/Downloads/data_jobs.csv",
+  "original_sha256": "635241ed09ccee18bdae1f83b45f26d6759e0aa2513c529f6190e9054062436c",
+  "copy_matches_original": true,
+  "verified_at_utc": "2026-12-01T11:44:06+00:00"
+}

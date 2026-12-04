@@ -1,0 +1,9 @@
+metric,value
+total rows,785741.0
+rows with missing job_skills,117037.0
+rows with unparseable job_skills,0.0
+rows with usable skill list,668704.0
+distinct raw skill strings,252.0
+median skills per posting,5.0
+mean skills per posting,5.47
+max skills per posting,53.0

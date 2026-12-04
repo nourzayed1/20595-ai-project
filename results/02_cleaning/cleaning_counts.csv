@@ -1,0 +1,8 @@
+step,rows_before,rows_after,removed,flagged,reason
+raw rows loaded,785741,785741,0,0,source file
+exact duplicates removed,785741,785640,101,0,all 17 columns identical; kept first
+potential duplicates flagged,785640,785640,0,1419,same title+company+location+posted date; kept
+missing skill list,785640,668654,116986,0,job_skills is null
+invalid skill list,668654,668654,0,0,not a Python list or unparseable
+empty skill list,668654,668654,0,0,no non-empty skill after normalisation
+usable rows,668654,668654,0,0,at least one normalised skill

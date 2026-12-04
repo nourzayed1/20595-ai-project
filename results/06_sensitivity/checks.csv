@@ -1,0 +1,10 @@
+check,passed,expected,actual,note
+example_reproduces_saved_run,True,2722,2722,results/05_example/example_run.md
+example_top5_is_100_percent,True,"5/5 = 100.0, Exceptional","5/5 = 100.0, Exceptional",measured from the derived data
+denominator_equals_min_k_distinct,True,"denominator == min(K, distinct skills) in every row",true,the safeguard was not triggered unless a row has distinct_skills < K
+sample_constant_across_k,True,one n_usable per sample,true,posting sample held constant
+rating_consistent_with_common_rate,True,rating == common.rate(coverage) in every row,true,"internal consistency with the existing implementation, not independent correctness"
+rating_bands_unchanged,True,80/60/40 boundaries as documented,all six boundary probes match,"reuses common.rate, so this confirms the thresholds were not altered"
+recommendations_identical_across_k,True,one recommendation list per sample,true,expected by construction: recommend_skills does not take K; not evidence about the market
+boundary_tie_alphabetical_where_present,True,"where a tie exists, the alphabetically first skill is included",0 tie(s) observed; check is vacuous in this run,"ties are an observed finding, not a pass/fail condition; codebook section 6 tie-break"
+raw_hash_unchanged,True,635241ed09ccee18bdae1f83b45f26d6759e0aa2513c529f6190e9054062436c,635241ed09ccee18bdae1f83b45f26d6759e0aa2513c529f6190e9054062436c,data/raw/data_jobs.csv untouched

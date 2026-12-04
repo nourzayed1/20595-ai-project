@@ -1,0 +1,14 @@
+Environment record
+recorded_at_utc: 2026-12-01T11:40:25+00:00
+python_version: 3.12.3
+python_executable: /Users/nourzayed/Downloads/career_agent /.venv/bin/python
+platform: macOS-13.1-arm64-arm-64bit
+machine: arm64
+uv_version: uv 0.13.9 (6b2d39dcc 2026-11-17 aarch64-apple-darwin)
+
+packages:
+  pandas: 3.1.1
+  numpy: 2.5.5
+  statsmodels: 0.15.0
+  matplotlib: 3.11.2
+  scipy: 1.18.1

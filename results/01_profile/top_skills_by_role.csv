@@ -1,0 +1,2257 @@
+job_title_short,skill,postings,role_postings_with_skills,pct_of_role_postings,rank_in_role
+Business Analyst,sql,17346,36755,47.19,1
+Business Analyst,excel,17108,36755,46.55,2
+Business Analyst,tableau,9313,36755,25.34,3
+Business Analyst,power bi,9229,36755,25.11,4
+Business Analyst,python,8089,36755,22.01,5
+Business Analyst,powerpoint,4583,36755,12.47,6
+Business Analyst,r,4032,36755,10.97,7
+Business Analyst,word,3666,36755,9.97,8
+Business Analyst,sap,3641,36755,9.91,9
+Business Analyst,sas,3602,36755,9.8,10
+Business Analyst,azure,2533,36755,6.89,11
+Business Analyst,flow,2401,36755,6.53,12
+Business Analyst,oracle,2325,36755,6.33,13
+Business Analyst,go,1908,36755,5.19,14
+Business Analyst,sql server,1840,36755,5.01,15
+Business Analyst,aws,1820,36755,4.95,16
+Business Analyst,jira,1723,36755,4.69,17
+Business Analyst,vba,1439,36755,3.92,18
+Business Analyst,dax,1188,36755,3.23,19
+Business Analyst,snowflake,1187,36755,3.23,20
+Business Analyst,outlook,1154,36755,3.14,21
+Business Analyst,qlik,1145,36755,3.12,22
+Business Analyst,looker,1129,36755,3.07,23
+Business Analyst,java,1121,36755,3.05,24
+Business Analyst,alteryx,1078,36755,2.93,25
+Business Analyst,sharepoint,963,36755,2.62,26
+Business Analyst,ssis,919,36755,2.5,27
+Business Analyst,visio,862,36755,2.35,28
+Business Analyst,ssrs,813,36755,2.21,29
+Business Analyst,sheets,777,36755,2.11,30
+Business Analyst,javascript,771,36755,2.1,31
+Business Analyst,spark,745,36755,2.03,32
+Business Analyst,confluence,727,36755,1.98,33
+Business Analyst,c,628,36755,1.71,34
+Business Analyst,hadoop,627,36755,1.71,35
+Business Analyst,redshift,622,36755,1.69,36
+Business Analyst,linux,607,36755,1.65,37
+Business Analyst,express,590,36755,1.61,38
+Business Analyst,gcp,580,36755,1.58,39
+Business Analyst,windows,576,36755,1.57,40
+Business Analyst,mysql,540,36755,1.47,41
+Business Analyst,databricks,528,36755,1.44,42
+Business Analyst,cognos,522,36755,1.42,43
+Business Analyst,git,519,36755,1.41,44
+Business Analyst,microstrategy,517,36755,1.41,45
+Business Analyst,bigquery,509,36755,1.38,46
+Business Analyst,spss,504,36755,1.37,47
+Business Analyst,spreadsheet,443,36755,1.21,48
+Business Analyst,t-sql,397,36755,1.08,49
+Business Analyst,html,374,36755,1.02,50
+Business Analyst,mongodb,352,36755,0.96,51
+Business Analyst,gdpr,343,36755,0.93,52
+Business Analyst,nosql,342,36755,0.93,53
+Business Analyst,c#,329,36755,0.9,54
+Business Analyst,kubernetes,325,36755,0.88,55
+Business Analyst,postgresql,321,36755,0.87,56
+Business Analyst,airflow,318,36755,0.87,57
+Business Analyst,docker,308,36755,0.84,58
+Business Analyst,shell,292,36755,0.79,59
+Business Analyst,selenium,280,36755,0.76,60
+Business Analyst,jenkins,263,36755,0.72,61
+Business Analyst,pandas,259,36755,0.7,62
+Business Analyst,ms access,258,36755,0.7,63
+Business Analyst,github,249,36755,0.68,64
+Business Analyst,css,241,36755,0.66,65
+Business Analyst,scala,234,36755,0.64,66
+Business Analyst,c++,221,36755,0.6,67
+Business Analyst,kafka,220,36755,0.6,68
+Business Analyst,matlab,215,36755,0.58,69
+Business Analyst,react,211,36755,0.57,70
+Business Analyst,ruby,204,36755,0.56,71
+Business Analyst,visual basic,193,36755,0.53,72
+Business Analyst,crystal,185,36755,0.5,73
+Business Analyst,unix,182,36755,0.5,74
+Business Analyst,pyspark,177,36755,0.48,75
+Business Analyst,terraform,177,36755,0.48,76
+Business Analyst,splunk,170,36755,0.46,77
+Business Analyst,swift,165,36755,0.45,78
+Business Analyst,powershell,162,36755,0.44,79
+Business Analyst,php,160,36755,0.44,80
+Business Analyst,assembly,154,36755,0.42,81
+Business Analyst,db2,151,36755,0.41,82
+Business Analyst,bash,148,36755,0.4,83
+Business Analyst,terminal,143,36755,0.39,84
+Business Analyst,numpy,142,36755,0.39,85
+Business Analyst,phoenix,134,36755,0.36,86
+Business Analyst,gitlab,133,36755,0.36,87
+Business Analyst,zoom,127,36755,0.35,88
+Business Analyst,spring,125,36755,0.34,89
+Business Analyst,slack,124,36755,0.34,90
+Business Analyst,planner,121,36755,0.33,91
+Business Analyst,ansible,120,36755,0.33,92
+Business Analyst,atlassian,118,36755,0.32,93
+Business Analyst,chef,116,36755,0.32,94
+Business Analyst,perl,104,36755,0.28,95
+Business Analyst,vmware,104,36755,0.28,96
+Business Analyst,jupyter,98,36755,0.27,97
+Business Analyst,notion,95,36755,0.26,98
+Business Analyst,scikit-learn,95,36755,0.26,99
+Business Analyst,vue,93,36755,0.25,100
+Business Analyst,tensorflow,90,36755,0.24,101
+Business Analyst,matplotlib,88,36755,0.24,102
+Business Analyst,angular,87,36755,0.24,103
+Business Analyst,firebase,86,36755,0.23,104
+Business Analyst,smartsheet,84,36755,0.23,105
+Business Analyst,bitbucket,81,36755,0.22,106
+Business Analyst,unity,81,36755,0.22,107
+Business Analyst,watson,79,36755,0.21,108
+Business Analyst,wire,76,36755,0.21,109
+Business Analyst,typescript,75,36755,0.2,110
+Business Analyst,cassandra,74,36755,0.2,111
+Business Analyst,asana,71,36755,0.19,112
+Business Analyst,elasticsearch,71,36755,0.19,113
+Business Analyst,pytorch,66,36755,0.18,114
+Business Analyst,trello,65,36755,0.18,115
+Business Analyst,unify,60,36755,0.16,116
+Business Analyst,microsoft teams,53,36755,0.14,117
+Business Analyst,redis,52,36755,0.14,118
+Business Analyst,vb.net,44,36755,0.12,119
+Business Analyst,rust,42,36755,0.11,120
+Business Analyst,dynamodb,41,36755,0.11,121
+Business Analyst,mongo,41,36755,0.11,122
+Business Analyst,keras,40,36755,0.11,123
+Business Analyst,asp.net,39,36755,0.11,124
+Business Analyst,django,39,36755,0.11,125
+Business Analyst,golang,38,36755,0.1,126
+Business Analyst,node,38,36755,0.1,127
+Business Analyst,jquery,36,36755,0.1,128
+Business Analyst,macos,36,36755,0.1,129
+Business Analyst,node.js,34,36755,0.09,130
+Business Analyst,seaborn,34,36755,0.09,131
+Business Analyst,julia,32,36755,0.09,132
+Business Analyst,ubuntu,32,36755,0.09,133
+Business Analyst,graphql,30,36755,0.08,134
+Business Analyst,mariadb,29,36755,0.08,135
+Business Analyst,aurora,26,36755,0.07,136
+Business Analyst,openstack,26,36755,0.07,137
+Business Analyst,flutter,25,36755,0.07,138
+Business Analyst,npm,25,36755,0.07,139
+Business Analyst,monday.com,24,36755,0.07,140
+Business Analyst,clickup,23,36755,0.06,141
+Business Analyst,plotly,23,36755,0.06,142
+Business Analyst,puppet,23,36755,0.06,143
+Business Analyst,svn,23,36755,0.06,144
+Business Analyst,cobol,22,36755,0.06,145
+Business Analyst,colocation,22,36755,0.06,146
+Business Analyst,kotlin,22,36755,0.06,147
+Business Analyst,flask,21,36755,0.06,148
+Business Analyst,ibm cloud,21,36755,0.06,149
+Business Analyst,neo4j,20,36755,0.05,150
+Business Analyst,groovy,19,36755,0.05,151
+Business Analyst,no-sql,19,36755,0.05,152
+Business Analyst,yarn,18,36755,0.05,153
+Business Analyst,airtable,17,36755,0.05,154
+Business Analyst,arch,17,36755,0.05,155
+Business Analyst,drupal,17,36755,0.05,156
+Business Analyst,webex,17,36755,0.05,157
+Business Analyst,redhat,16,36755,0.04,158
+Business Analyst,fastapi,14,36755,0.04,159
+Business Analyst,workfront,13,36755,0.04,160
+Business Analyst,powerbi,12,36755,0.03,161
+Business Analyst,symphony,12,36755,0.03,162
+Business Analyst,electron,11,36755,0.03,163
+Business Analyst,solidity,11,36755,0.03,164
+Business Analyst,dart,10,36755,0.03,165
+Business Analyst,mlr,10,36755,0.03,166
+Business Analyst,react.js,10,36755,0.03,167
+Business Analyst,sass,10,36755,0.03,168
+Business Analyst,dplyr,9,36755,0.02,169
+Business Analyst,heroku,8,36755,0.02,170
+Business Analyst,nltk,8,36755,0.02,171
+Business Analyst,twilio,8,36755,0.02,172
+Business Analyst,datarobot,7,36755,0.02,173
+Business Analyst,objective-c,7,36755,0.02,174
+Business Analyst,ringcentral,7,36755,0.02,175
+Business Analyst,couchbase,6,36755,0.02,176
+Business Analyst,delphi,6,36755,0.02,177
+Business Analyst,ruby on rails,6,36755,0.02,178
+Business Analyst,unreal,6,36755,0.02,179
+Business Analyst,centos,5,36755,0.01,180
+Business Analyst,debian,5,36755,0.01,181
+Business Analyst,elixir,5,36755,0.01,182
+Business Analyst,hugging face,5,36755,0.01,183
+Business Analyst,laravel,5,36755,0.01,184
+Business Analyst,lua,5,36755,0.01,185
+Business Analyst,opencv,5,36755,0.01,186
+Business Analyst,pulumi,5,36755,0.01,187
+Business Analyst,rshiny,5,36755,0.01,188
+Business Analyst,vue.js,5,36755,0.01,189
+Business Analyst,ggplot2,4,36755,0.01,190
+Business Analyst,mxnet,4,36755,0.01,191
+Business Analyst,sqlite,4,36755,0.01,192
+Business Analyst,suse,4,36755,0.01,193
+Business Analyst,theano,4,36755,0.01,194
+Business Analyst,wrike,4,36755,0.01,195
+Business Analyst,apl,3,36755,0.01,196
+Business Analyst,asp.net core,3,36755,0.01,197
+Business Analyst,firestore,3,36755,0.01,198
+Business Analyst,fortran,3,36755,0.01,199
+Business Analyst,mattermost,3,36755,0.01,200
+Business Analyst,next.js,3,36755,0.01,201
+Business Analyst,ocaml,3,36755,0.01,202
+Business Analyst,symfony,3,36755,0.01,203
+Business Analyst,tidyverse,3,36755,0.01,204
+Business Analyst,clojure,2,36755,0.01,205
+Business Analyst,cordova,2,36755,0.01,206
+Business Analyst,couchdb,2,36755,0.01,207
+Business Analyst,google chat,2,36755,0.01,208
+Business Analyst,haskell,2,36755,0.01,209
+Business Analyst,lisp,2,36755,0.01,210
+Business Analyst,pascal,2,36755,0.01,211
+Business Analyst,play framework,2,36755,0.01,212
+Business Analyst,sqlserver,2,36755,0.01,213
+Business Analyst,svelte,2,36755,0.01,214
+Business Analyst,capacitor,1,36755,0.0,215
+Business Analyst,chainer,1,36755,0.0,216
+Business Analyst,codecommit,1,36755,0.0,217
+Business Analyst,digitalocean,1,36755,0.0,218
+Business Analyst,f#,1,36755,0.0,219
+Business Analyst,ionic,1,36755,0.0,220
+Business Analyst,kali,1,36755,0.0,221
+Business Analyst,shogun,1,36755,0.0,222
+Business Analyst,tidyr,1,36755,0.0,223
+Cloud Engineer,python,3116,8969,34.74,1
+Cloud Engineer,aws,3075,8969,34.28,2
+Cloud Engineer,azure,2943,8969,32.81,3
+Cloud Engineer,sql,2227,8969,24.83,4
+Cloud Engineer,linux,1637,8969,18.25,5
+Cloud Engineer,terraform,1607,8969,17.92,6
+Cloud Engineer,kubernetes,1554,8969,17.33,7
+Cloud Engineer,java,1217,8969,13.57,8
+Cloud Engineer,gcp,1200,8969,13.38,9
+Cloud Engineer,docker,1152,8969,12.84,10
+Cloud Engineer,windows,1105,8969,12.32,11
+Cloud Engineer,go,873,8969,9.73,12
+Cloud Engineer,ansible,812,8969,9.05,13
+Cloud Engineer,excel,767,8969,8.55,14
+Cloud Engineer,git,753,8969,8.4,15
+Cloud Engineer,javascript,743,8969,8.28,16
+Cloud Engineer,jenkins,709,8969,7.91,17
+Cloud Engineer,powershell,653,8969,7.28,18
+Cloud Engineer,spark,648,8969,7.22,19
+Cloud Engineer,bash,601,8969,6.7,20
+Cloud Engineer,vmware,538,8969,6.0,21
+Cloud Engineer,kafka,534,8969,5.95,22
+Cloud Engineer,mongodb,524,8969,5.84,23
+Cloud Engineer,ruby,504,8969,5.62,24
+Cloud Engineer,oracle,463,8969,5.16,25
+Cloud Engineer,github,454,8969,5.06,26
+Cloud Engineer,databricks,434,8969,4.84,27
+Cloud Engineer,tableau,411,8969,4.58,28
+Cloud Engineer,flow,403,8969,4.49,29
+Cloud Engineer,shell,402,8969,4.48,30
+Cloud Engineer,snowflake,386,8969,4.3,31
+Cloud Engineer,power bi,383,8969,4.27,32
+Cloud Engineer,nosql,378,8969,4.21,33
+Cloud Engineer,jira,375,8969,4.18,34
+Cloud Engineer,r,362,8969,4.04,35
+Cloud Engineer,c#,350,8969,3.9,36
+Cloud Engineer,word,335,8969,3.74,37
+Cloud Engineer,scala,333,8969,3.71,38
+Cloud Engineer,sql server,325,8969,3.62,39
+Cloud Engineer,hadoop,318,8969,3.55,40
+Cloud Engineer,c++,315,8969,3.51,41
+Cloud Engineer,mysql,313,8969,3.49,42
+Cloud Engineer,c,294,8969,3.28,43
+Cloud Engineer,html,286,8969,3.19,44
+Cloud Engineer,redshift,279,8969,3.11,45
+Cloud Engineer,bigquery,275,8969,3.07,46
+Cloud Engineer,gitlab,272,8969,3.03,47
+Cloud Engineer,postgresql,262,8969,2.92,48
+Cloud Engineer,airflow,260,8969,2.9,49
+Cloud Engineer,sap,259,8969,2.89,50
+Cloud Engineer,react,257,8969,2.87,51
+Cloud Engineer,unix,252,8969,2.81,52
+Cloud Engineer,typescript,227,8969,2.53,53
+Cloud Engineer,css,216,8969,2.41,54
+Cloud Engineer,puppet,211,8969,2.35,55
+Cloud Engineer,chef,210,8969,2.34,56
+Cloud Engineer,splunk,195,8969,2.17,57
+Cloud Engineer,perl,189,8969,2.11,58
+Cloud Engineer,sas,178,8969,1.98,59
+Cloud Engineer,looker,175,8969,1.95,60
+Cloud Engineer,golang,171,8969,1.91,61
+Cloud Engineer,elasticsearch,170,8969,1.9,62
+Cloud Engineer,powerpoint,170,8969,1.9,63
+Cloud Engineer,confluence,164,8969,1.83,64
+Cloud Engineer,gdpr,158,8969,1.76,65
+Cloud Engineer,ubuntu,156,8969,1.74,66
+Cloud Engineer,pyspark,148,8969,1.65,67
+Cloud Engineer,dynamodb,147,8969,1.64,68
+Cloud Engineer,openstack,147,8969,1.64,69
+Cloud Engineer,sharepoint,145,8969,1.62,70
+Cloud Engineer,angular,138,8969,1.54,71
+Cloud Engineer,php,136,8969,1.52,72
+Cloud Engineer,express,126,8969,1.4,73
+Cloud Engineer,node.js,125,8969,1.39,74
+Cloud Engineer,redis,125,8969,1.39,75
+Cloud Engineer,spring,121,8969,1.35,76
+Cloud Engineer,bitbucket,120,8969,1.34,77
+Cloud Engineer,outlook,118,8969,1.32,78
+Cloud Engineer,cassandra,106,8969,1.18,79
+Cloud Engineer,firebase,104,8969,1.16,80
+Cloud Engineer,redhat,103,8969,1.15,81
+Cloud Engineer,node,98,8969,1.09,82
+Cloud Engineer,pandas,95,8969,1.06,83
+Cloud Engineer,tensorflow,94,8969,1.05,84
+Cloud Engineer,selenium,91,8969,1.01,85
+Cloud Engineer,assembly,90,8969,1.0,86
+Cloud Engineer,atlassian,81,8969,0.9,87
+Cloud Engineer,sheets,72,8969,0.8,88
+Cloud Engineer,groovy,66,8969,0.74,89
+Cloud Engineer,graphql,65,8969,0.72,90
+Cloud Engineer,kotlin,63,8969,0.7,91
+Cloud Engineer,visio,62,8969,0.69,92
+Cloud Engineer,matlab,60,8969,0.67,93
+Cloud Engineer,swift,60,8969,0.67,94
+Cloud Engineer,unity,60,8969,0.67,95
+Cloud Engineer,centos,59,8969,0.66,96
+Cloud Engineer,pytorch,59,8969,0.66,97
+Cloud Engineer,qlik,58,8969,0.65,98
+Cloud Engineer,slack,54,8969,0.6,99
+Cloud Engineer,macos,53,8969,0.59,100
+Cloud Engineer,numpy,49,8969,0.55,101
+Cloud Engineer,ssis,49,8969,0.55,102
+Cloud Engineer,zoom,49,8969,0.55,103
+Cloud Engineer,aurora,48,8969,0.54,104
+Cloud Engineer,mongo,48,8969,0.54,105
+Cloud Engineer,jupyter,46,8969,0.51,106
+Cloud Engineer,notion,44,8969,0.49,107
+Cloud Engineer,rust,44,8969,0.49,108
+Cloud Engineer,t-sql,44,8969,0.49,109
+Cloud Engineer,django,43,8969,0.48,110
+Cloud Engineer,colocation,42,8969,0.47,111
+Cloud Engineer,vue,42,8969,0.47,112
+Cloud Engineer,pulumi,38,8969,0.42,113
+Cloud Engineer,jquery,37,8969,0.41,114
+Cloud Engineer,suse,36,8969,0.4,115
+Cloud Engineer,vba,36,8969,0.4,116
+Cloud Engineer,db2,33,8969,0.37,117
+Cloud Engineer,terminal,33,8969,0.37,118
+Cloud Engineer,neo4j,30,8969,0.33,119
+Cloud Engineer,ssrs,30,8969,0.33,120
+Cloud Engineer,alteryx,28,8969,0.31,121
+Cloud Engineer,ruby on rails,28,8969,0.31,122
+Cloud Engineer,scikit-learn,28,8969,0.31,123
+Cloud Engineer,svn,28,8969,0.31,124
+Cloud Engineer,mariadb,27,8969,0.3,125
+Cloud Engineer,no-sql,25,8969,0.28,126
+Cloud Engineer,unify,25,8969,0.28,127
+Cloud Engineer,debian,24,8969,0.27,128
+Cloud Engineer,microstrategy,24,8969,0.27,129
+Cloud Engineer,vue.js,24,8969,0.27,130
+Cloud Engineer,yarn,23,8969,0.26,131
+Cloud Engineer,flask,22,8969,0.25,132
+Cloud Engineer,dax,21,8969,0.23,133
+Cloud Engineer,spreadsheet,20,8969,0.22,134
+Cloud Engineer,asp.net,19,8969,0.21,135
+Cloud Engineer,codecommit,19,8969,0.21,136
+Cloud Engineer,flutter,19,8969,0.21,137
+Cloud Engineer,microsoft teams,19,8969,0.21,138
+Cloud Engineer,fastapi,18,8969,0.2,139
+Cloud Engineer,ibm cloud,18,8969,0.2,140
+Cloud Engineer,keras,18,8969,0.2,141
+Cloud Engineer,watson,18,8969,0.2,142
+Cloud Engineer,planner,16,8969,0.18,143
+Cloud Engineer,solidity,16,8969,0.18,144
+Cloud Engineer,wire,16,8969,0.18,145
+Cloud Engineer,cognos,15,8969,0.17,146
+Cloud Engineer,react.js,15,8969,0.17,147
+Cloud Engineer,spss,15,8969,0.17,148
+Cloud Engineer,crystal,14,8969,0.16,149
+Cloud Engineer,drupal,14,8969,0.16,150
+Cloud Engineer,unreal,14,8969,0.16,151
+Cloud Engineer,visual basic,14,8969,0.16,152
+Cloud Engineer,npm,13,8969,0.14,153
+Cloud Engineer,phoenix,13,8969,0.14,154
+Cloud Engineer,julia,12,8969,0.13,155
+Cloud Engineer,webex,11,8969,0.12,156
+Cloud Engineer,couchbase,10,8969,0.11,157
+Cloud Engineer,objective-c,10,8969,0.11,158
+Cloud Engineer,cobol,9,8969,0.1,159
+Cloud Engineer,elixir,9,8969,0.1,160
+Cloud Engineer,firestore,9,8969,0.1,161
+Cloud Engineer,laravel,9,8969,0.1,162
+Cloud Engineer,lua,9,8969,0.1,163
+Cloud Engineer,ms access,9,8969,0.1,164
+Cloud Engineer,sass,7,8969,0.08,165
+Cloud Engineer,angular.js,6,8969,0.07,166
+Cloud Engineer,couchdb,6,8969,0.07,167
+Cloud Engineer,electron,6,8969,0.07,168
+Cloud Engineer,xamarin,6,8969,0.07,169
+Cloud Engineer,heroku,5,8969,0.06,170
+Cloud Engineer,mxnet,5,8969,0.06,171
+Cloud Engineer,plotly,5,8969,0.06,172
+Cloud Engineer,trello,5,8969,0.06,173
+Cloud Engineer,blazor,4,8969,0.04,174
+Cloud Engineer,fedora,4,8969,0.04,175
+Cloud Engineer,matplotlib,4,8969,0.04,176
+Cloud Engineer,arch,3,8969,0.03,177
+Cloud Engineer,asana,3,8969,0.03,178
+Cloud Engineer,asp.net core,3,8969,0.03,179
+Cloud Engineer,capacitor,3,8969,0.03,180
+Cloud Engineer,dart,3,8969,0.03,181
+Cloud Engineer,digitalocean,3,8969,0.03,182
+Cloud Engineer,erlang,3,8969,0.03,183
+Cloud Engineer,hugging face,3,8969,0.03,184
+Cloud Engineer,ionic,3,8969,0.03,185
+Cloud Engineer,lisp,3,8969,0.03,186
+Cloud Engineer,next.js,3,8969,0.03,187
+Cloud Engineer,nltk,3,8969,0.03,188
+Cloud Engineer,opencv,3,8969,0.03,189
+Cloud Engineer,smartsheet,3,8969,0.03,190
+Cloud Engineer,symfony,3,8969,0.03,191
+Cloud Engineer,symphony,3,8969,0.03,192
+Cloud Engineer,airtable,2,8969,0.02,193
+Cloud Engineer,apl,2,8969,0.02,194
+Cloud Engineer,cordova,2,8969,0.02,195
+Cloud Engineer,fortran,2,8969,0.02,196
+Cloud Engineer,kali,2,8969,0.02,197
+Cloud Engineer,nuix,2,8969,0.02,198
+Cloud Engineer,ovh,2,8969,0.02,199
+Cloud Engineer,pascal,2,8969,0.02,200
+Cloud Engineer,seaborn,2,8969,0.02,201
+Cloud Engineer,twilio,2,8969,0.02,202
+Cloud Engineer,vb.net,2,8969,0.02,203
+Cloud Engineer,workfront,2,8969,0.02,204
+Cloud Engineer,datarobot,1,8969,0.01,205
+Cloud Engineer,delphi,1,8969,0.01,206
+Cloud Engineer,f#,1,8969,0.01,207
+Cloud Engineer,gatsby,1,8969,0.01,208
+Cloud Engineer,haskell,1,8969,0.01,209
+Cloud Engineer,mlr,1,8969,0.01,210
+Cloud Engineer,svelte,1,8969,0.01,211
+Cloud Engineer,theano,1,8969,0.01,212
+Cloud Engineer,wrike,1,8969,0.01,213
+Data Analyst,sql,92428,159394,57.99,1
+Data Analyst,excel,66860,159394,41.95,2
+Data Analyst,python,57190,159394,35.88,3
+Data Analyst,tableau,46455,159394,29.14,4
+Data Analyst,power bi,39380,159394,24.71,5
+Data Analyst,r,29996,159394,18.82,6
+Data Analyst,sas,27998,159394,17.57,7
+Data Analyst,powerpoint,13822,159394,8.67,8
+Data Analyst,word,13562,159394,8.51,9
+Data Analyst,sap,11280,159394,7.08,10
+Data Analyst,azure,10913,159394,6.85,11
+Data Analyst,oracle,10387,159394,6.52,12
+Data Analyst,aws,9047,159394,5.68,13
+Data Analyst,sql server,8288,159394,5.2,14
+Data Analyst,go,7905,159394,4.96,15
+Data Analyst,flow,7259,159394,4.55,16
+Data Analyst,vba,6841,159394,4.29,17
+Data Analyst,looker,6259,159394,3.93,18
+Data Analyst,snowflake,6178,159394,3.88,19
+Data Analyst,qlik,5681,159394,3.56,20
+Data Analyst,java,5238,159394,3.29,21
+Data Analyst,spark,5029,159394,3.16,22
+Data Analyst,jira,4746,159394,2.98,23
+Data Analyst,spss,4707,159394,2.95,24
+Data Analyst,javascript,4600,159394,2.89,25
+Data Analyst,alteryx,4570,159394,2.87,26
+Data Analyst,hadoop,4184,159394,2.62,27
+Data Analyst,sharepoint,4086,159394,2.56,28
+Data Analyst,outlook,4023,159394,2.52,29
+Data Analyst,bigquery,3431,159394,2.15,30
+Data Analyst,dax,3406,159394,2.14,31
+Data Analyst,gcp,3392,159394,2.13,32
+Data Analyst,mysql,3180,159394,2.0,33
+Data Analyst,databricks,3152,159394,1.98,34
+Data Analyst,sheets,3129,159394,1.96,35
+Data Analyst,ssis,3031,159394,1.9,36
+Data Analyst,c,3002,159394,1.88,37
+Data Analyst,git,2925,159394,1.84,38
+Data Analyst,pandas,2860,159394,1.79,39
+Data Analyst,ssrs,2715,159394,1.7,40
+Data Analyst,nosql,2428,159394,1.52,41
+Data Analyst,visio,2269,159394,1.42,42
+Data Analyst,redshift,2207,159394,1.38,43
+Data Analyst,cognos,2140,159394,1.34,44
+Data Analyst,spreadsheet,2137,159394,1.34,45
+Data Analyst,mongodb,2106,159394,1.32,46
+Data Analyst,windows,2022,159394,1.27,47
+Data Analyst,matlab,2016,159394,1.26,48
+Data Analyst,airflow,2002,159394,1.26,49
+Data Analyst,gdpr,2002,159394,1.26,50
+Data Analyst,postgresql,1931,159394,1.21,51
+Data Analyst,confluence,1922,159394,1.21,52
+Data Analyst,scala,1857,159394,1.17,53
+Data Analyst,linux,1824,159394,1.14,54
+Data Analyst,c++,1796,159394,1.13,55
+Data Analyst,express,1795,159394,1.13,56
+Data Analyst,html,1793,159394,1.12,57
+Data Analyst,ms access,1717,159394,1.08,58
+Data Analyst,c#,1647,159394,1.03,59
+Data Analyst,microstrategy,1623,159394,1.02,60
+Data Analyst,pyspark,1599,159394,1.0,61
+Data Analyst,numpy,1532,159394,0.96,62
+Data Analyst,t-sql,1426,159394,0.89,63
+Data Analyst,github,1385,159394,0.87,64
+Data Analyst,kafka,1200,159394,0.75,65
+Data Analyst,shell,1198,159394,0.75,66
+Data Analyst,crystal,1183,159394,0.74,67
+Data Analyst,unix,1170,159394,0.73,68
+Data Analyst,visual basic,1080,159394,0.68,69
+Data Analyst,css,1041,159394,0.65,70
+Data Analyst,db2,1010,159394,0.63,71
+Data Analyst,docker,1000,159394,0.63,72
+Data Analyst,matplotlib,943,159394,0.59,73
+Data Analyst,jupyter,937,159394,0.59,74
+Data Analyst,php,887,159394,0.56,75
+Data Analyst,vue,887,159394,0.56,76
+Data Analyst,firebase,826,159394,0.52,77
+Data Analyst,react,789,159394,0.49,78
+Data Analyst,tensorflow,771,159394,0.48,79
+Data Analyst,spring,731,159394,0.46,80
+Data Analyst,splunk,728,159394,0.46,81
+Data Analyst,jenkins,726,159394,0.46,82
+Data Analyst,chef,725,159394,0.45,83
+Data Analyst,scikit-learn,714,159394,0.45,84
+Data Analyst,powershell,683,159394,0.43,85
+Data Analyst,kubernetes,633,159394,0.4,86
+Data Analyst,ruby,610,159394,0.38,87
+Data Analyst,perl,577,159394,0.36,88
+Data Analyst,terminal,572,159394,0.36,89
+Data Analyst,assembly,546,159394,0.34,90
+Data Analyst,bash,536,159394,0.34,91
+Data Analyst,gitlab,511,159394,0.32,92
+Data Analyst,pytorch,485,159394,0.3,93
+Data Analyst,zoom,465,159394,0.29,94
+Data Analyst,plotly,464,159394,0.29,95
+Data Analyst,slack,435,159394,0.27,96
+Data Analyst,elasticsearch,404,159394,0.25,97
+Data Analyst,seaborn,404,159394,0.25,98
+Data Analyst,planner,402,159394,0.25,99
+Data Analyst,notion,380,159394,0.24,100
+Data Analyst,angular,376,159394,0.24,101
+Data Analyst,smartsheet,366,159394,0.23,102
+Data Analyst,bitbucket,338,159394,0.21,103
+Data Analyst,atlassian,336,159394,0.21,104
+Data Analyst,swift,326,159394,0.2,105
+Data Analyst,cassandra,320,159394,0.2,106
+Data Analyst,phoenix,316,159394,0.2,107
+Data Analyst,microsoft teams,311,159394,0.2,108
+Data Analyst,mongo,285,159394,0.18,109
+Data Analyst,unity,277,159394,0.17,110
+Data Analyst,terraform,270,159394,0.17,111
+Data Analyst,flask,236,159394,0.15,112
+Data Analyst,neo4j,232,159394,0.15,113
+Data Analyst,julia,223,159394,0.14,114
+Data Analyst,django,217,159394,0.14,115
+Data Analyst,jquery,209,159394,0.13,116
+Data Analyst,keras,209,159394,0.13,117
+Data Analyst,dynamodb,208,159394,0.13,118
+Data Analyst,unify,206,159394,0.13,119
+Data Analyst,ansible,186,159394,0.12,120
+Data Analyst,aurora,183,159394,0.11,121
+Data Analyst,vmware,183,159394,0.11,122
+Data Analyst,asp.net,181,159394,0.11,123
+Data Analyst,no-sql,178,159394,0.11,124
+Data Analyst,asana,176,159394,0.11,125
+Data Analyst,macos,176,159394,0.11,126
+Data Analyst,selenium,157,159394,0.1,127
+Data Analyst,ibm cloud,156,159394,0.1,128
+Data Analyst,watson,139,159394,0.09,129
+Data Analyst,typescript,130,159394,0.08,130
+Data Analyst,vb.net,130,159394,0.08,131
+Data Analyst,ggplot2,128,159394,0.08,132
+Data Analyst,node.js,128,159394,0.08,133
+Data Analyst,node,126,159394,0.08,134
+Data Analyst,redis,119,159394,0.07,135
+Data Analyst,mariadb,117,159394,0.07,136
+Data Analyst,trello,110,159394,0.07,137
+Data Analyst,rshiny,108,159394,0.07,138
+Data Analyst,wire,101,159394,0.06,139
+Data Analyst,dplyr,94,159394,0.06,140
+Data Analyst,webex,94,159394,0.06,141
+Data Analyst,cobol,93,159394,0.06,142
+Data Analyst,airtable,88,159394,0.06,143
+Data Analyst,graphql,83,159394,0.05,144
+Data Analyst,golang,79,159394,0.05,145
+Data Analyst,tidyverse,79,159394,0.05,146
+Data Analyst,yarn,76,159394,0.05,147
+Data Analyst,groovy,71,159394,0.04,148
+Data Analyst,rust,67,159394,0.04,149
+Data Analyst,dart,65,159394,0.04,150
+Data Analyst,kotlin,64,159394,0.04,151
+Data Analyst,arch,63,159394,0.04,152
+Data Analyst,flutter,63,159394,0.04,153
+Data Analyst,monday.com,61,159394,0.04,154
+Data Analyst,powerbi,60,159394,0.04,155
+Data Analyst,svn,58,159394,0.04,156
+Data Analyst,symphony,55,159394,0.03,157
+Data Analyst,sqlite,54,159394,0.03,158
+Data Analyst,apl,53,159394,0.03,159
+Data Analyst,solidity,49,159394,0.03,160
+Data Analyst,opencv,46,159394,0.03,161
+Data Analyst,redhat,43,159394,0.03,162
+Data Analyst,drupal,42,159394,0.03,163
+Data Analyst,datarobot,41,159394,0.03,164
+Data Analyst,puppet,40,159394,0.03,165
+Data Analyst,sass,39,159394,0.02,166
+Data Analyst,wrike,39,159394,0.02,167
+Data Analyst,fastapi,35,159394,0.02,168
+Data Analyst,fortran,35,159394,0.02,169
+Data Analyst,nltk,33,159394,0.02,170
+Data Analyst,electron,32,159394,0.02,171
+Data Analyst,workfront,31,159394,0.02,172
+Data Analyst,twilio,30,159394,0.02,173
+Data Analyst,cordova,29,159394,0.02,174
+Data Analyst,ubuntu,29,159394,0.02,175
+Data Analyst,laravel,26,159394,0.02,176
+Data Analyst,openstack,25,159394,0.02,177
+Data Analyst,ruby on rails,25,159394,0.02,178
+Data Analyst,google chat,24,159394,0.02,179
+Data Analyst,npm,24,159394,0.02,180
+Data Analyst,ringcentral,24,159394,0.02,181
+Data Analyst,vue.js,24,159394,0.02,182
+Data Analyst,elixir,23,159394,0.01,183
+Data Analyst,unreal,23,159394,0.01,184
+Data Analyst,couchbase,22,159394,0.01,185
+Data Analyst,symfony,22,159394,0.01,186
+Data Analyst,centos,21,159394,0.01,187
+Data Analyst,clickup,21,159394,0.01,188
+Data Analyst,mxnet,20,159394,0.01,189
+Data Analyst,delphi,17,159394,0.01,190
+Data Analyst,lua,17,159394,0.01,191
+Data Analyst,digitalocean,16,159394,0.01,192
+Data Analyst,tidyr,16,159394,0.01,193
+Data Analyst,wsl,16,159394,0.01,194
+Data Analyst,erlang,14,159394,0.01,195
+Data Analyst,colocation,13,159394,0.01,196
+Data Analyst,firestore,13,159394,0.01,197
+Data Analyst,heroku,13,159394,0.01,198
+Data Analyst,mlr,13,159394,0.01,199
+Data Analyst,nuix,13,159394,0.01,200
+Data Analyst,svelte,13,159394,0.01,201
+Data Analyst,ionic,12,159394,0.01,202
+Data Analyst,react.js,12,159394,0.01,203
+Data Analyst,asp.net core,11,159394,0.01,204
+Data Analyst,hugging face,11,159394,0.01,205
+Data Analyst,objective-c,11,159394,0.01,206
+Data Analyst,clojure,10,159394,0.01,207
+Data Analyst,play framework,10,159394,0.01,208
+Data Analyst,debian,8,159394,0.01,209
+Data Analyst,lisp,8,159394,0.01,210
+Data Analyst,microsoft lists,8,159394,0.01,211
+Data Analyst,pascal,8,159394,0.01,212
+Data Analyst,qt,8,159394,0.01,213
+Data Analyst,sqlserver,8,159394,0.01,214
+Data Analyst,theano,8,159394,0.01,215
+Data Analyst,codecommit,6,159394,0.0,216
+Data Analyst,blazor,5,159394,0.0,217
+Data Analyst,couchdb,4,159394,0.0,218
+Data Analyst,f#,4,159394,0.0,219
+Data Analyst,haskell,4,159394,0.0,220
+Data Analyst,kali,4,159394,0.0,221
+Data Analyst,next.js,4,159394,0.0,222
+Data Analyst,pulumi,3,159394,0.0,223
+Data Analyst,shogun,3,159394,0.0,224
+Data Analyst,angular.js,2,159394,0.0,225
+Data Analyst,mattermost,2,159394,0.0,226
+Data Analyst,xamarin,2,159394,0.0,227
+Data Analyst,capacitor,1,159394,0.0,228
+Data Analyst,chainer,1,159394,0.0,229
+Data Analyst,esquisse,1,159394,0.0,230
+Data Analyst,gtx,1,159394,0.0,231
+Data Analyst,msaccess,1,159394,0.0,232
+Data Analyst,nuxt.js,1,159394,0.0,233
+Data Analyst,ovh,1,159394,0.0,234
+Data Analyst,suse,1,159394,0.0,235
+Data Engineer,sql,113130,169362,66.8,1
+Data Engineer,python,108022,169362,63.78,2
+Data Engineer,aws,62049,169362,36.64,3
+Data Engineer,azure,60674,169362,35.83,4
+Data Engineer,spark,53656,169362,31.68,5
+Data Engineer,java,35559,169362,21.0,6
+Data Engineer,kafka,29073,169362,17.17,7
+Data Engineer,hadoop,28815,169362,17.01,8
+Data Engineer,scala,28716,169362,16.96,9
+Data Engineer,databricks,27477,169362,16.22,10
+Data Engineer,snowflake,26624,169362,15.72,11
+Data Engineer,airflow,25505,169362,15.06,12
+Data Engineer,gcp,22215,169362,13.12,13
+Data Engineer,nosql,21965,169362,12.97,14
+Data Engineer,git,19257,169362,11.37,15
+Data Engineer,power bi,18838,169362,11.12,16
+Data Engineer,tableau,18766,169362,11.08,17
+Data Engineer,redshift,18010,169362,10.63,18
+Data Engineer,sql server,16924,169362,9.99,19
+Data Engineer,mongodb,16582,169362,9.79,20
+Data Engineer,oracle,16113,169362,9.51,21
+Data Engineer,pyspark,16065,169362,9.49,22
+Data Engineer,docker,15738,169362,9.29,23
+Data Engineer,kubernetes,14844,169362,8.76,24
+Data Engineer,r,12655,169362,7.47,25
+Data Engineer,linux,11023,169362,6.51,26
+Data Engineer,bigquery,10376,169362,6.13,27
+Data Engineer,mysql,10049,169362,5.93,28
+Data Engineer,terraform,9971,169362,5.89,29
+Data Engineer,ssis,9959,169362,5.88,30
+Data Engineer,flow,9711,169362,5.73,31
+Data Engineer,postgresql,9506,169362,5.61,32
+Data Engineer,jenkins,9493,169362,5.61,33
+Data Engineer,shell,9374,169362,5.53,34
+Data Engineer,go,9001,169362,5.31,35
+Data Engineer,excel,8504,169362,5.02,36
+Data Engineer,sas,7488,169362,4.42,37
+Data Engineer,jira,7238,169362,4.27,38
+Data Engineer,github,6995,169362,4.13,39
+Data Engineer,cassandra,6665,169362,3.94,40
+Data Engineer,c#,6301,169362,3.72,41
+Data Engineer,pandas,6251,169362,3.69,42
+Data Engineer,javascript,5897,169362,3.48,43
+Data Engineer,sap,5669,169362,3.35,44
+Data Engineer,unix,5483,169362,3.24,45
+Data Engineer,c++,4359,169362,2.57,46
+Data Engineer,t-sql,4337,169362,2.56,47
+Data Engineer,elasticsearch,4262,169362,2.52,48
+Data Engineer,looker,4162,169362,2.46,49
+Data Engineer,gitlab,4069,169362,2.4,50
+Data Engineer,bash,4026,169362,2.38,51
+Data Engineer,dynamodb,3712,169362,2.19,52
+Data Engineer,qlik,3583,169362,2.12,53
+Data Engineer,confluence,3578,169362,2.11,54
+Data Engineer,ansible,3380,169362,2.0,55
+Data Engineer,word,3335,169362,1.97,56
+Data Engineer,windows,3329,169362,1.97,57
+Data Engineer,ssrs,3311,169362,1.95,58
+Data Engineer,powershell,3252,169362,1.92,59
+Data Engineer,c,2903,169362,1.71,60
+Data Engineer,numpy,2762,169362,1.63,61
+Data Engineer,ruby,2546,169362,1.5,62
+Data Engineer,alteryx,2294,169362,1.35,63
+Data Engineer,tensorflow,2290,169362,1.35,64
+Data Engineer,dax,2215,169362,1.31,65
+Data Engineer,redis,2213,169362,1.31,66
+Data Engineer,bitbucket,2134,169362,1.26,67
+Data Engineer,react,1995,169362,1.18,68
+Data Engineer,gdpr,1971,169362,1.16,69
+Data Engineer,spring,1946,169362,1.15,70
+Data Engineer,mongo,1936,169362,1.14,71
+Data Engineer,db2,1895,169362,1.12,72
+Data Engineer,jupyter,1878,169362,1.11,73
+Data Engineer,pytorch,1793,169362,1.06,74
+Data Engineer,aurora,1649,169362,0.97,75
+Data Engineer,scikit-learn,1635,169362,0.97,76
+Data Engineer,splunk,1594,169362,0.94,77
+Data Engineer,express,1523,169362,0.9,78
+Data Engineer,angular,1446,169362,0.85,79
+Data Engineer,flask,1445,169362,0.85,80
+Data Engineer,neo4j,1429,169362,0.84,81
+Data Engineer,html,1407,169362,0.83,82
+Data Engineer,no-sql,1347,169362,0.8,83
+Data Engineer,cognos,1306,169362,0.77,84
+Data Engineer,microstrategy,1297,169362,0.77,85
+Data Engineer,golang,1282,169362,0.76,86
+Data Engineer,yarn,1263,169362,0.75,87
+Data Engineer,perl,1258,169362,0.74,88
+Data Engineer,powerpoint,1248,169362,0.74,89
+Data Engineer,typescript,1174,169362,0.69,90
+Data Engineer,chef,1168,169362,0.69,91
+Data Engineer,django,1156,169362,0.68,92
+Data Engineer,php,1137,169362,0.67,93
+Data Engineer,sharepoint,1036,169362,0.61,94
+Data Engineer,graphql,1035,169362,0.61,95
+Data Engineer,css,1009,169362,0.6,96
+Data Engineer,node.js,906,169362,0.53,97
+Data Engineer,matlab,873,169362,0.52,98
+Data Engineer,vba,871,169362,0.51,99
+Data Engineer,ibm cloud,822,169362,0.49,100
+Data Engineer,outlook,804,169362,0.47,101
+Data Engineer,visio,758,169362,0.45,102
+Data Engineer,keras,748,169362,0.44,103
+Data Engineer,vmware,726,169362,0.43,104
+Data Engineer,selenium,703,169362,0.42,105
+Data Engineer,kotlin,698,169362,0.41,106
+Data Engineer,fastapi,678,169362,0.4,107
+Data Engineer,vue,651,169362,0.38,108
+Data Engineer,node,643,169362,0.38,109
+Data Engineer,matplotlib,627,169362,0.37,110
+Data Engineer,atlassian,609,169362,0.36,111
+Data Engineer,puppet,598,169362,0.35,112
+Data Engineer,rust,561,169362,0.33,113
+Data Engineer,unity,555,169362,0.33,114
+Data Engineer,slack,547,169362,0.32,115
+Data Engineer,mariadb,497,169362,0.29,116
+Data Engineer,phoenix,476,169362,0.28,117
+Data Engineer,svn,442,169362,0.26,118
+Data Engineer,notion,432,169362,0.26,119
+Data Engineer,groovy,411,169362,0.24,120
+Data Engineer,firebase,402,169362,0.24,121
+Data Engineer,spss,398,169362,0.23,122
+Data Engineer,unify,392,169362,0.23,123
+Data Engineer,couchbase,390,169362,0.23,124
+Data Engineer,plotly,364,169362,0.21,125
+Data Engineer,sheets,343,169362,0.2,126
+Data Engineer,zoom,329,169362,0.19,127
+Data Engineer,assembly,322,169362,0.19,128
+Data Engineer,julia,322,169362,0.19,129
+Data Engineer,crystal,317,169362,0.19,130
+Data Engineer,redhat,313,169362,0.18,131
+Data Engineer,swift,287,169362,0.17,132
+Data Engineer,ubuntu,282,169362,0.17,133
+Data Engineer,jquery,272,169362,0.16,134
+Data Engineer,terminal,261,169362,0.15,135
+Data Engineer,asp.net,255,169362,0.15,136
+Data Engineer,seaborn,245,169362,0.14,137
+Data Engineer,centos,241,169362,0.14,138
+Data Engineer,visual basic,218,169362,0.13,139
+Data Engineer,colocation,214,169362,0.13,140
+Data Engineer,vue.js,182,169362,0.11,141
+Data Engineer,firestore,175,169362,0.1,142
+Data Engineer,openstack,173,169362,0.1,143
+Data Engineer,react.js,173,169362,0.1,144
+Data Engineer,spreadsheet,170,169362,0.1,145
+Data Engineer,watson,161,169362,0.1,146
+Data Engineer,pulumi,159,169362,0.09,147
+Data Engineer,macos,155,169362,0.09,148
+Data Engineer,planner,146,169362,0.09,149
+Data Engineer,ms access,141,169362,0.08,150
+Data Engineer,trello,135,169362,0.08,151
+Data Engineer,ruby on rails,127,169362,0.07,152
+Data Engineer,solidity,124,169362,0.07,153
+Data Engineer,datarobot,121,169362,0.07,154
+Data Engineer,couchdb,112,169362,0.07,155
+Data Engineer,microsoft teams,110,169362,0.06,156
+Data Engineer,codecommit,109,169362,0.06,157
+Data Engineer,nltk,108,169362,0.06,158
+Data Engineer,opencv,108,169362,0.06,159
+Data Engineer,clojure,107,169362,0.06,160
+Data Engineer,cobol,107,169362,0.06,161
+Data Engineer,vb.net,99,169362,0.06,162
+Data Engineer,haskell,98,169362,0.06,163
+Data Engineer,flutter,95,169362,0.06,164
+Data Engineer,wire,90,169362,0.05,165
+Data Engineer,f#,84,169362,0.05,166
+Data Engineer,rshiny,84,169362,0.05,167
+Data Engineer,asana,82,169362,0.05,168
+Data Engineer,elixir,82,169362,0.05,169
+Data Engineer,sqlite,82,169362,0.05,170
+Data Engineer,laravel,78,169362,0.05,171
+Data Engineer,debian,71,169362,0.04,172
+Data Engineer,sass,70,169362,0.04,173
+Data Engineer,airtable,68,169362,0.04,174
+Data Engineer,ggplot2,64,169362,0.04,175
+Data Engineer,dplyr,62,169362,0.04,176
+Data Engineer,npm,62,169362,0.04,177
+Data Engineer,smartsheet,60,169362,0.04,178
+Data Engineer,ovh,56,169362,0.03,179
+Data Engineer,symphony,55,169362,0.03,180
+Data Engineer,twilio,53,169362,0.03,181
+Data Engineer,webex,49,169362,0.03,182
+Data Engineer,heroku,48,169362,0.03,183
+Data Engineer,mxnet,48,169362,0.03,184
+Data Engineer,arch,47,169362,0.03,185
+Data Engineer,theano,47,169362,0.03,186
+Data Engineer,symfony,46,169362,0.03,187
+Data Engineer,angular.js,45,169362,0.03,188
+Data Engineer,unreal,45,169362,0.03,189
+Data Engineer,dart,44,169362,0.03,190
+Data Engineer,lua,43,169362,0.03,191
+Data Engineer,clickup,40,169362,0.02,192
+Data Engineer,ionic,39,169362,0.02,193
+Data Engineer,drupal,37,169362,0.02,194
+Data Engineer,next.js,36,169362,0.02,195
+Data Engineer,erlang,33,169362,0.02,196
+Data Engineer,fortran,32,169362,0.02,197
+Data Engineer,hugging face,31,169362,0.02,198
+Data Engineer,powerbi,31,169362,0.02,199
+Data Engineer,objective-c,28,169362,0.02,200
+Data Engineer,pascal,28,169362,0.02,201
+Data Engineer,digitalocean,27,169362,0.02,202
+Data Engineer,asp.net core,25,169362,0.01,203
+Data Engineer,electron,25,169362,0.01,204
+Data Engineer,cordova,23,169362,0.01,205
+Data Engineer,monday.com,23,169362,0.01,206
+Data Engineer,suse,22,169362,0.01,207
+Data Engineer,svelte,19,169362,0.01,208
+Data Engineer,gatsby,18,169362,0.01,209
+Data Engineer,apl,17,169362,0.01,210
+Data Engineer,blazor,17,169362,0.01,211
+Data Engineer,ringcentral,17,169362,0.01,212
+Data Engineer,tidyverse,17,169362,0.01,213
+Data Engineer,qt,16,169362,0.01,214
+Data Engineer,wsl,16,169362,0.01,215
+Data Engineer,mlpack,15,169362,0.01,216
+Data Engineer,delphi,14,169362,0.01,217
+Data Engineer,play framework,12,169362,0.01,218
+Data Engineer,fedora,11,169362,0.01,219
+Data Engineer,google chat,11,169362,0.01,220
+Data Engineer,lisp,11,169362,0.01,221
+Data Engineer,xamarin,10,169362,0.01,222
+Data Engineer,sqlserver,6,169362,0.0,223
+Data Engineer,wrike,6,169362,0.0,224
+Data Engineer,kali,5,169362,0.0,225
+Data Engineer,nuix,5,169362,0.0,226
+Data Engineer,ocaml,5,169362,0.0,227
+Data Engineer,fastify,4,169362,0.0,228
+Data Engineer,mattermost,4,169362,0.0,229
+Data Engineer,mlr,4,169362,0.0,230
+Data Engineer,shogun,4,169362,0.0,231
+Data Engineer,workfront,4,169362,0.0,232
+Data Engineer,dlib,3,169362,0.0,233
+Data Engineer,ember.js,3,169362,0.0,234
+Data Engineer,homebrew,3,169362,0.0,235
+Data Engineer,asp.netcore,2,169362,0.0,236
+Data Engineer,chainer,1,169362,0.0,237
+Data Engineer,dingtalk,1,169362,0.0,238
+Data Engineer,linode,1,169362,0.0,239
+Data Scientist,python,113711,145807,77.99,1
+Data Scientist,sql,78982,145807,54.17,2
+Data Scientist,r,59566,145807,40.85,3
+Data Scientist,sas,29534,145807,20.26,4
+Data Scientist,tableau,29445,145807,20.19,5
+Data Scientist,aws,26256,145807,18.01,6
+Data Scientist,spark,24286,145807,16.66,7
+Data Scientist,azure,21664,145807,14.86,8
+Data Scientist,tensorflow,19153,145807,13.14,9
+Data Scientist,excel,17545,145807,12.03,10
+Data Scientist,java,16254,145807,11.15,11
+Data Scientist,power bi,15721,145807,10.78,12
+Data Scientist,hadoop,15536,145807,10.66,13
+Data Scientist,pytorch,15037,145807,10.31,14
+Data Scientist,pandas,14834,145807,10.17,15
+Data Scientist,git,12240,145807,8.39,16
+Data Scientist,scikit-learn,11611,145807,7.96,17
+Data Scientist,numpy,10791,145807,7.4,18
+Data Scientist,scala,10390,145807,7.13,19
+Data Scientist,gcp,8717,145807,5.98,20
+Data Scientist,databricks,8552,145807,5.87,21
+Data Scientist,c++,8073,145807,5.54,22
+Data Scientist,docker,7741,145807,5.31,23
+Data Scientist,go,7628,145807,5.23,24
+Data Scientist,keras,7555,145807,5.18,25
+Data Scientist,nosql,7458,145807,5.11,26
+Data Scientist,pyspark,6854,145807,4.7,27
+Data Scientist,matlab,6750,145807,4.63,28
+Data Scientist,mongodb,6240,145807,4.28,29
+Data Scientist,snowflake,5756,145807,3.95,30
+Data Scientist,oracle,5718,145807,3.92,31
+Data Scientist,matplotlib,5302,145807,3.64,32
+Data Scientist,word,5206,145807,3.57,33
+Data Scientist,javascript,5149,145807,3.53,34
+Data Scientist,linux,5087,145807,3.49,35
+Data Scientist,powerpoint,4848,145807,3.32,36
+Data Scientist,c,4731,145807,3.24,37
+Data Scientist,kubernetes,4653,145807,3.19,38
+Data Scientist,flow,4606,145807,3.16,39
+Data Scientist,github,4525,145807,3.1,40
+Data Scientist,jupyter,4168,145807,2.86,41
+Data Scientist,sql server,4078,145807,2.8,42
+Data Scientist,mysql,3939,145807,2.7,43
+Data Scientist,airflow,3915,145807,2.69,44
+Data Scientist,qlik,3702,145807,2.54,45
+Data Scientist,sap,3604,145807,2.47,46
+Data Scientist,kafka,3574,145807,2.45,47
+Data Scientist,jira,3441,145807,2.36,48
+Data Scientist,spss,3341,145807,2.29,49
+Data Scientist,bigquery,3193,145807,2.19,50
+Data Scientist,looker,3003,145807,2.06,51
+Data Scientist,redshift,2857,145807,1.96,52
+Data Scientist,postgresql,2604,145807,1.79,53
+Data Scientist,c#,2568,145807,1.76,54
+Data Scientist,plotly,2457,145807,1.69,55
+Data Scientist,jenkins,2330,145807,1.6,56
+Data Scientist,seaborn,2320,145807,1.59,57
+Data Scientist,alteryx,2068,145807,1.42,58
+Data Scientist,vba,2047,145807,1.4,59
+Data Scientist,shell,1942,145807,1.33,60
+Data Scientist,windows,1874,145807,1.29,61
+Data Scientist,elasticsearch,1692,145807,1.16,62
+Data Scientist,unix,1667,145807,1.14,63
+Data Scientist,nltk,1665,145807,1.14,64
+Data Scientist,confluence,1627,145807,1.12,65
+Data Scientist,cassandra,1596,145807,1.09,66
+Data Scientist,outlook,1515,145807,1.04,67
+Data Scientist,bash,1508,145807,1.03,68
+Data Scientist,gitlab,1456,145807,1.0,69
+Data Scientist,julia,1438,145807,0.99,70
+Data Scientist,flask,1430,145807,0.98,71
+Data Scientist,express,1427,145807,0.98,72
+Data Scientist,spring,1418,145807,0.97,73
+Data Scientist,ruby,1412,145807,0.97,74
+Data Scientist,html,1403,145807,0.96,75
+Data Scientist,perl,1328,145807,0.91,76
+Data Scientist,opencv,1228,145807,0.84,77
+Data Scientist,react,1217,145807,0.83,78
+Data Scientist,neo4j,1168,145807,0.8,79
+Data Scientist,sharepoint,1153,145807,0.79,80
+Data Scientist,gdpr,1026,145807,0.7,81
+Data Scientist,django,1010,145807,0.69,82
+Data Scientist,ssis,991,145807,0.68,83
+Data Scientist,splunk,978,145807,0.67,84
+Data Scientist,css,945,145807,0.65,85
+Data Scientist,bitbucket,913,145807,0.63,86
+Data Scientist,dax,877,145807,0.6,87
+Data Scientist,ggplot2,861,145807,0.59,88
+Data Scientist,terraform,829,145807,0.57,89
+Data Scientist,microstrategy,817,145807,0.56,90
+Data Scientist,angular,736,145807,0.5,91
+Data Scientist,php,700,145807,0.48,92
+Data Scientist,ssrs,670,145807,0.46,93
+Data Scientist,mxnet,668,145807,0.46,94
+Data Scientist,tidyverse,642,145807,0.44,95
+Data Scientist,t-sql,595,145807,0.41,96
+Data Scientist,chef,567,145807,0.39,97
+Data Scientist,sheets,557,145807,0.38,98
+Data Scientist,theano,556,145807,0.38,99
+Data Scientist,visio,542,145807,0.37,100
+Data Scientist,vue,532,145807,0.36,101
+Data Scientist,fastapi,531,145807,0.36,102
+Data Scientist,hugging face,524,145807,0.36,103
+Data Scientist,dynamodb,516,145807,0.35,104
+Data Scientist,phoenix,516,145807,0.35,105
+Data Scientist,cognos,511,145807,0.35,106
+Data Scientist,mongo,511,145807,0.35,107
+Data Scientist,redis,508,145807,0.35,108
+Data Scientist,spreadsheet,503,145807,0.34,109
+Data Scientist,no-sql,464,145807,0.32,110
+Data Scientist,rshiny,453,145807,0.31,111
+Data Scientist,ansible,448,145807,0.31,112
+Data Scientist,ibm cloud,443,145807,0.3,113
+Data Scientist,db2,439,145807,0.3,114
+Data Scientist,datarobot,416,145807,0.29,115
+Data Scientist,notion,415,145807,0.28,116
+Data Scientist,powershell,411,145807,0.28,117
+Data Scientist,atlassian,409,145807,0.28,118
+Data Scientist,slack,405,145807,0.28,119
+Data Scientist,crystal,403,145807,0.28,120
+Data Scientist,golang,402,145807,0.28,121
+Data Scientist,dplyr,377,145807,0.26,122
+Data Scientist,visual basic,372,145807,0.26,123
+Data Scientist,zoom,361,145807,0.25,124
+Data Scientist,watson,359,145807,0.25,125
+Data Scientist,node.js,344,145807,0.24,126
+Data Scientist,aurora,339,145807,0.23,127
+Data Scientist,terminal,325,145807,0.22,128
+Data Scientist,assembly,316,145807,0.22,129
+Data Scientist,jquery,306,145807,0.21,130
+Data Scientist,typescript,306,145807,0.21,131
+Data Scientist,swift,303,145807,0.21,132
+Data Scientist,rust,298,145807,0.2,133
+Data Scientist,ms access,295,145807,0.2,134
+Data Scientist,yarn,249,145807,0.17,135
+Data Scientist,selenium,246,145807,0.17,136
+Data Scientist,node,232,145807,0.16,137
+Data Scientist,svn,232,145807,0.16,138
+Data Scientist,unity,225,145807,0.15,139
+Data Scientist,firebase,218,145807,0.15,140
+Data Scientist,kotlin,198,145807,0.14,141
+Data Scientist,planner,189,145807,0.13,142
+Data Scientist,unify,189,145807,0.13,143
+Data Scientist,digitalocean,185,145807,0.13,144
+Data Scientist,graphql,169,145807,0.12,145
+Data Scientist,mariadb,146,145807,0.1,146
+Data Scientist,fortran,143,145807,0.1,147
+Data Scientist,asp.net,140,145807,0.1,148
+Data Scientist,ubuntu,135,145807,0.09,149
+Data Scientist,vmware,128,145807,0.09,150
+Data Scientist,trello,127,145807,0.09,151
+Data Scientist,solidity,124,145807,0.09,152
+Data Scientist,microsoft teams,103,145807,0.07,153
+Data Scientist,apl,101,145807,0.07,154
+Data Scientist,centos,100,145807,0.07,155
+Data Scientist,asana,98,145807,0.07,156
+Data Scientist,sqlite,93,145807,0.06,157
+Data Scientist,macos,92,145807,0.06,158
+Data Scientist,puppet,92,145807,0.06,159
+Data Scientist,symphony,85,145807,0.06,160
+Data Scientist,redhat,84,145807,0.06,161
+Data Scientist,electron,82,145807,0.06,162
+Data Scientist,arch,75,145807,0.05,163
+Data Scientist,flutter,69,145807,0.05,164
+Data Scientist,mlr,66,145807,0.05,165
+Data Scientist,airtable,65,145807,0.04,166
+Data Scientist,unreal,61,145807,0.04,167
+Data Scientist,vb.net,58,145807,0.04,168
+Data Scientist,groovy,57,145807,0.04,169
+Data Scientist,wire,57,145807,0.04,170
+Data Scientist,react.js,56,145807,0.04,171
+Data Scientist,smartsheet,56,145807,0.04,172
+Data Scientist,dart,54,145807,0.04,173
+Data Scientist,vue.js,54,145807,0.04,174
+Data Scientist,openstack,51,145807,0.03,175
+Data Scientist,elixir,49,145807,0.03,176
+Data Scientist,couchbase,48,145807,0.03,177
+Data Scientist,npm,47,145807,0.03,178
+Data Scientist,ruby on rails,47,145807,0.03,179
+Data Scientist,clojure,42,145807,0.03,180
+Data Scientist,codecommit,40,145807,0.03,181
+Data Scientist,firestore,40,145807,0.03,182
+Data Scientist,lua,36,145807,0.02,183
+Data Scientist,monday.com,35,145807,0.02,184
+Data Scientist,powerbi,35,145807,0.02,185
+Data Scientist,lisp,34,145807,0.02,186
+Data Scientist,tidyr,33,145807,0.02,187
+Data Scientist,cordova,32,145807,0.02,188
+Data Scientist,wsl,31,145807,0.02,189
+Data Scientist,twilio,30,145807,0.02,190
+Data Scientist,webex,30,145807,0.02,191
+Data Scientist,haskell,29,145807,0.02,192
+Data Scientist,laravel,29,145807,0.02,193
+Data Scientist,qt,29,145807,0.02,194
+Data Scientist,drupal,26,145807,0.02,195
+Data Scientist,heroku,22,145807,0.02,196
+Data Scientist,ringcentral,22,145807,0.02,197
+Data Scientist,colocation,21,145807,0.01,198
+Data Scientist,pascal,21,145807,0.01,199
+Data Scientist,pulumi,19,145807,0.01,200
+Data Scientist,sass,18,145807,0.01,201
+Data Scientist,debian,16,145807,0.01,202
+Data Scientist,dlib,16,145807,0.01,203
+Data Scientist,cobol,15,145807,0.01,204
+Data Scientist,ovh,15,145807,0.01,205
+Data Scientist,next.js,14,145807,0.01,206
+Data Scientist,angular.js,12,145807,0.01,207
+Data Scientist,couchdb,11,145807,0.01,208
+Data Scientist,delphi,11,145807,0.01,209
+Data Scientist,erlang,11,145807,0.01,210
+Data Scientist,asp.net core,10,145807,0.01,211
+Data Scientist,blazor,10,145807,0.01,212
+Data Scientist,nuix,10,145807,0.01,213
+Data Scientist,fedora,9,145807,0.01,214
+Data Scientist,ionic,9,145807,0.01,215
+Data Scientist,objective-c,9,145807,0.01,216
+Data Scientist,svelte,9,145807,0.01,217
+Data Scientist,homebrew,8,145807,0.01,218
+Data Scientist,mlpack,8,145807,0.01,219
+Data Scientist,symfony,8,145807,0.01,220
+Data Scientist,wrike,8,145807,0.01,221
+Data Scientist,chainer,7,145807,0.0,222
+Data Scientist,f#,6,145807,0.0,223
+Data Scientist,linode,6,145807,0.0,224
+Data Scientist,ocaml,6,145807,0.0,225
+Data Scientist,clickup,5,145807,0.0,226
+Data Scientist,xamarin,5,145807,0.0,227
+Data Scientist,huggingface,4,145807,0.0,228
+Data Scientist,fastify,3,145807,0.0,229
+Data Scientist,esquisse,2,145807,0.0,230
+Data Scientist,play framework,2,145807,0.0,231
+Data Scientist,workfront,2,145807,0.0,232
+Data Scientist,mattermost,1,145807,0.0,233
+Data Scientist,nuxt.js,1,145807,0.0,234
+Data Scientist,shogun,1,145807,0.0,235
+Data Scientist,sqlserver,1,145807,0.0,236
+Data Scientist,wimi,1,145807,0.0,237
+Machine Learning Engineer,python,9677,12171,79.51,1
+Machine Learning Engineer,pytorch,4388,12171,36.05,2
+Machine Learning Engineer,tensorflow,4302,12171,35.35,3
+Machine Learning Engineer,aws,3781,12171,31.07,4
+Machine Learning Engineer,sql,3487,12171,28.65,5
+Machine Learning Engineer,azure,2729,12171,22.42,6
+Machine Learning Engineer,spark,2713,12171,22.29,7
+Machine Learning Engineer,docker,2663,12171,21.88,8
+Machine Learning Engineer,java,2347,12171,19.28,9
+Machine Learning Engineer,kubernetes,2308,12171,18.96,10
+Machine Learning Engineer,scikit-learn,2001,12171,16.44,11
+Machine Learning Engineer,gcp,1689,12171,13.88,12
+Machine Learning Engineer,git,1614,12171,13.26,13
+Machine Learning Engineer,r,1571,12171,12.91,14
+Machine Learning Engineer,pandas,1569,12171,12.89,15
+Machine Learning Engineer,keras,1456,12171,11.96,16
+Machine Learning Engineer,numpy,1256,12171,10.32,17
+Machine Learning Engineer,hadoop,1193,12171,9.8,18
+Machine Learning Engineer,c++,1189,12171,9.77,19
+Machine Learning Engineer,airflow,1164,12171,9.56,20
+Machine Learning Engineer,scala,1128,12171,9.27,21
+Machine Learning Engineer,linux,1056,12171,8.68,22
+Machine Learning Engineer,go,936,12171,7.69,23
+Machine Learning Engineer,databricks,920,12171,7.56,24
+Machine Learning Engineer,kafka,885,12171,7.27,25
+Machine Learning Engineer,terraform,761,12171,6.25,26
+Machine Learning Engineer,nosql,743,12171,6.1,27
+Machine Learning Engineer,mongodb,660,12171,5.42,28
+Machine Learning Engineer,github,615,12171,5.05,29
+Machine Learning Engineer,excel,583,12171,4.79,30
+Machine Learning Engineer,jenkins,569,12171,4.68,31
+Machine Learning Engineer,flow,493,12171,4.05,32
+Machine Learning Engineer,pyspark,491,12171,4.03,33
+Machine Learning Engineer,mysql,449,12171,3.69,34
+Machine Learning Engineer,tableau,403,12171,3.31,35
+Machine Learning Engineer,javascript,397,12171,3.26,36
+Machine Learning Engineer,snowflake,382,12171,3.14,37
+Machine Learning Engineer,sas,366,12171,3.01,38
+Machine Learning Engineer,c,364,12171,2.99,39
+Machine Learning Engineer,matplotlib,356,12171,2.92,40
+Machine Learning Engineer,opencv,327,12171,2.69,41
+Machine Learning Engineer,bigquery,317,12171,2.6,42
+Machine Learning Engineer,jira,299,12171,2.46,43
+Machine Learning Engineer,jupyter,291,12171,2.39,44
+Machine Learning Engineer,shell,285,12171,2.34,45
+Machine Learning Engineer,c#,281,12171,2.31,46
+Machine Learning Engineer,postgresql,278,12171,2.28,47
+Machine Learning Engineer,bash,276,12171,2.27,48
+Machine Learning Engineer,gitlab,273,12171,2.24,49
+Machine Learning Engineer,word,272,12171,2.23,50
+Machine Learning Engineer,flask,271,12171,2.23,51
+Machine Learning Engineer,oracle,267,12171,2.19,52
+Machine Learning Engineer,elasticsearch,262,12171,2.15,53
+Machine Learning Engineer,power bi,257,12171,2.11,54
+Machine Learning Engineer,ruby,248,12171,2.04,55
+Machine Learning Engineer,fastapi,240,12171,1.97,56
+Machine Learning Engineer,react,234,12171,1.92,57
+Machine Learning Engineer,redis,221,12171,1.82,58
+Machine Learning Engineer,redshift,220,12171,1.81,59
+Machine Learning Engineer,matlab,204,12171,1.68,60
+Machine Learning Engineer,sap,200,12171,1.64,61
+Machine Learning Engineer,ansible,192,12171,1.58,62
+Machine Learning Engineer,windows,187,12171,1.54,63
+Machine Learning Engineer,cassandra,182,12171,1.5,64
+Machine Learning Engineer,nltk,174,12171,1.43,65
+Machine Learning Engineer,unix,159,12171,1.31,66
+Machine Learning Engineer,django,147,12171,1.21,67
+Machine Learning Engineer,golang,144,12171,1.18,68
+Machine Learning Engineer,hugging face,142,12171,1.17,69
+Machine Learning Engineer,sql server,140,12171,1.15,70
+Machine Learning Engineer,mxnet,135,12171,1.11,71
+Machine Learning Engineer,confluence,127,12171,1.04,72
+Machine Learning Engineer,dynamodb,122,12171,1.0,73
+Machine Learning Engineer,typescript,121,12171,0.99,74
+Machine Learning Engineer,express,112,12171,0.92,75
+Machine Learning Engineer,slack,112,12171,0.92,76
+Machine Learning Engineer,bitbucket,111,12171,0.91,77
+Machine Learning Engineer,html,111,12171,0.91,78
+Machine Learning Engineer,powerpoint,100,12171,0.82,79
+Machine Learning Engineer,spring,99,12171,0.81,80
+Machine Learning Engineer,angular,92,12171,0.76,81
+Machine Learning Engineer,seaborn,91,12171,0.75,82
+Machine Learning Engineer,gdpr,83,12171,0.68,83
+Machine Learning Engineer,theano,83,12171,0.68,84
+Machine Learning Engineer,css,76,12171,0.62,85
+Machine Learning Engineer,rust,73,12171,0.6,86
+Machine Learning Engineer,datarobot,72,12171,0.59,87
+Machine Learning Engineer,splunk,70,12171,0.58,88
+Machine Learning Engineer,ssis,70,12171,0.58,89
+Machine Learning Engineer,looker,68,12171,0.56,90
+Machine Learning Engineer,plotly,68,12171,0.56,91
+Machine Learning Engineer,powershell,67,12171,0.55,92
+Machine Learning Engineer,aurora,64,12171,0.53,93
+Machine Learning Engineer,perl,64,12171,0.53,94
+Machine Learning Engineer,alteryx,61,12171,0.5,95
+Machine Learning Engineer,assembly,61,12171,0.5,96
+Machine Learning Engineer,qlik,61,12171,0.5,97
+Machine Learning Engineer,no-sql,60,12171,0.49,98
+Machine Learning Engineer,php,60,12171,0.49,99
+Machine Learning Engineer,julia,58,12171,0.48,100
+Machine Learning Engineer,vba,58,12171,0.48,101
+Machine Learning Engineer,kotlin,56,12171,0.46,102
+Machine Learning Engineer,outlook,55,12171,0.45,103
+Machine Learning Engineer,swift,53,12171,0.44,104
+Machine Learning Engineer,selenium,51,12171,0.42,105
+Machine Learning Engineer,ubuntu,49,12171,0.4,106
+Machine Learning Engineer,node.js,48,12171,0.39,107
+Machine Learning Engineer,chef,46,12171,0.38,108
+Machine Learning Engineer,zoom,46,12171,0.38,109
+Machine Learning Engineer,atlassian,41,12171,0.34,110
+Machine Learning Engineer,neo4j,40,12171,0.33,111
+Machine Learning Engineer,mongo,39,12171,0.32,112
+Machine Learning Engineer,sheets,36,12171,0.3,113
+Machine Learning Engineer,firebase,34,12171,0.28,114
+Machine Learning Engineer,ssrs,34,12171,0.28,115
+Machine Learning Engineer,unify,34,12171,0.28,116
+Machine Learning Engineer,graphql,33,12171,0.27,117
+Machine Learning Engineer,sharepoint,33,12171,0.27,118
+Machine Learning Engineer,unity,33,12171,0.27,119
+Machine Learning Engineer,vue,32,12171,0.26,120
+Machine Learning Engineer,node,30,12171,0.25,121
+Machine Learning Engineer,puppet,30,12171,0.25,122
+Machine Learning Engineer,unreal,30,12171,0.25,123
+Machine Learning Engineer,clojure,29,12171,0.24,124
+Machine Learning Engineer,watson,26,12171,0.21,125
+Machine Learning Engineer,ibm cloud,25,12171,0.21,126
+Machine Learning Engineer,t-sql,25,12171,0.21,127
+Machine Learning Engineer,dax,24,12171,0.2,128
+Machine Learning Engineer,spss,24,12171,0.2,129
+Machine Learning Engineer,terminal,24,12171,0.2,130
+Machine Learning Engineer,db2,22,12171,0.18,131
+Machine Learning Engineer,notion,22,12171,0.18,132
+Machine Learning Engineer,svn,22,12171,0.18,133
+Machine Learning Engineer,vmware,22,12171,0.18,134
+Machine Learning Engineer,wire,22,12171,0.18,135
+Machine Learning Engineer,jquery,21,12171,0.17,136
+Machine Learning Engineer,redhat,21,12171,0.17,137
+Machine Learning Engineer,visio,19,12171,0.16,138
+Machine Learning Engineer,asp.net,17,12171,0.14,139
+Machine Learning Engineer,yarn,16,12171,0.13,140
+Machine Learning Engineer,haskell,15,12171,0.12,141
+Machine Learning Engineer,centos,14,12171,0.12,142
+Machine Learning Engineer,couchbase,14,12171,0.12,143
+Machine Learning Engineer,macos,14,12171,0.12,144
+Machine Learning Engineer,mariadb,14,12171,0.12,145
+Machine Learning Engineer,dlib,13,12171,0.11,146
+Machine Learning Engineer,phoenix,13,12171,0.11,147
+Machine Learning Engineer,ruby on rails,13,12171,0.11,148
+Machine Learning Engineer,trello,13,12171,0.11,149
+Machine Learning Engineer,vue.js,13,12171,0.11,150
+Machine Learning Engineer,groovy,12,12171,0.1,151
+Machine Learning Engineer,microstrategy,12,12171,0.1,152
+Machine Learning Engineer,openstack,12,12171,0.1,153
+Machine Learning Engineer,pulumi,12,12171,0.1,154
+Machine Learning Engineer,suse,12,12171,0.1,155
+Machine Learning Engineer,tidyverse,12,12171,0.1,156
+Machine Learning Engineer,visual basic,12,12171,0.1,157
+Machine Learning Engineer,lua,10,12171,0.08,158
+Machine Learning Engineer,f#,9,12171,0.07,159
+Machine Learning Engineer,fortran,9,12171,0.07,160
+Machine Learning Engineer,spreadsheet,9,12171,0.07,161
+Machine Learning Engineer,microsoft teams,8,12171,0.07,162
+Machine Learning Engineer,npm,8,12171,0.07,163
+Machine Learning Engineer,rshiny,8,12171,0.07,164
+Machine Learning Engineer,cognos,7,12171,0.06,165
+Machine Learning Engineer,electron,7,12171,0.06,166
+Machine Learning Engineer,flutter,7,12171,0.06,167
+Machine Learning Engineer,ms access,7,12171,0.06,168
+Machine Learning Engineer,planner,7,12171,0.06,169
+Machine Learning Engineer,react.js,7,12171,0.06,170
+Machine Learning Engineer,vb.net,7,12171,0.06,171
+Machine Learning Engineer,codecommit,6,12171,0.05,172
+Machine Learning Engineer,crystal,6,12171,0.05,173
+Machine Learning Engineer,debian,6,12171,0.05,174
+Machine Learning Engineer,digitalocean,6,12171,0.05,175
+Machine Learning Engineer,elixir,6,12171,0.05,176
+Machine Learning Engineer,erlang,6,12171,0.05,177
+Machine Learning Engineer,ggplot2,6,12171,0.05,178
+Machine Learning Engineer,ionic,6,12171,0.05,179
+Machine Learning Engineer,next.js,6,12171,0.05,180
+Machine Learning Engineer,airtable,5,12171,0.04,181
+Machine Learning Engineer,arch,5,12171,0.04,182
+Machine Learning Engineer,asana,5,12171,0.04,183
+Machine Learning Engineer,heroku,5,12171,0.04,184
+Machine Learning Engineer,laravel,5,12171,0.04,185
+Machine Learning Engineer,colocation,4,12171,0.03,186
+Machine Learning Engineer,dplyr,4,12171,0.03,187
+Machine Learning Engineer,drupal,4,12171,0.03,188
+Machine Learning Engineer,firestore,4,12171,0.03,189
+Machine Learning Engineer,solidity,4,12171,0.03,190
+Machine Learning Engineer,sqlite,4,12171,0.03,191
+Machine Learning Engineer,webex,4,12171,0.03,192
+Machine Learning Engineer,capacitor,3,12171,0.02,193
+Machine Learning Engineer,chainer,3,12171,0.02,194
+Machine Learning Engineer,homebrew,3,12171,0.02,195
+Machine Learning Engineer,lisp,3,12171,0.02,196
+Machine Learning Engineer,ocaml,3,12171,0.02,197
+Machine Learning Engineer,smartsheet,3,12171,0.02,198
+Machine Learning Engineer,twilio,3,12171,0.02,199
+Machine Learning Engineer,wsl,3,12171,0.02,200
+Machine Learning Engineer,apl,2,12171,0.02,201
+Machine Learning Engineer,cobol,2,12171,0.02,202
+Machine Learning Engineer,dart,2,12171,0.02,203
+Machine Learning Engineer,delphi,2,12171,0.02,204
+Machine Learning Engineer,objective-c,2,12171,0.02,205
+Machine Learning Engineer,pascal,2,12171,0.02,206
+Machine Learning Engineer,qt,2,12171,0.02,207
+Machine Learning Engineer,sass,2,12171,0.02,208
+Machine Learning Engineer,symphony,2,12171,0.02,209
+Machine Learning Engineer,angular.js,1,12171,0.01,210
+Machine Learning Engineer,asp.net core,1,12171,0.01,211
+Machine Learning Engineer,blazor,1,12171,0.01,212
+Machine Learning Engineer,clickup,1,12171,0.01,213
+Machine Learning Engineer,gatsby,1,12171,0.01,214
+Machine Learning Engineer,mlr,1,12171,0.01,215
+Machine Learning Engineer,monday.com,1,12171,0.01,216
+Machine Learning Engineer,nuix,1,12171,0.01,217
+Machine Learning Engineer,nuxt.js,1,12171,0.01,218
+Machine Learning Engineer,play framework,1,12171,0.01,219
+Machine Learning Engineer,powerbi,1,12171,0.01,220
+Machine Learning Engineer,tidyr,1,12171,0.01,221
+Machine Learning Engineer,xamarin,1,12171,0.01,222
+Senior Data Analyst,sql,17709,24870,71.21,1
+Senior Data Analyst,python,11051,24870,44.44,2
+Senior Data Analyst,tableau,9989,24870,40.16,3
+Senior Data Analyst,excel,8289,24870,33.33,4
+Senior Data Analyst,r,6234,24870,25.07,5
+Senior Data Analyst,power bi,6004,24870,24.14,6
+Senior Data Analyst,sas,5518,24870,22.19,7
+Senior Data Analyst,azure,2273,24870,9.14,8
+Senior Data Analyst,powerpoint,2148,24870,8.64,9
+Senior Data Analyst,aws,2127,24870,8.55,10
+Senior Data Analyst,snowflake,1983,24870,7.97,11
+Senior Data Analyst,looker,1982,24870,7.97,12
+Senior Data Analyst,oracle,1884,24870,7.58,13
+Senior Data Analyst,word,1749,24870,7.03,14
+Senior Data Analyst,sql server,1690,24870,6.8,15
+Senior Data Analyst,sap,1546,24870,6.22,16
+Senior Data Analyst,go,1509,24870,6.07,17
+Senior Data Analyst,flow,1433,24870,5.76,18
+Senior Data Analyst,spark,1368,24870,5.5,19
+Senior Data Analyst,alteryx,1186,24870,4.77,20
+Senior Data Analyst,jira,1031,24870,4.15,21
+Senior Data Analyst,qlik,1015,24870,4.08,22
+Senior Data Analyst,hadoop,1008,24870,4.05,23
+Senior Data Analyst,vba,925,24870,3.72,24
+Senior Data Analyst,databricks,917,24870,3.69,25
+Senior Data Analyst,bigquery,854,24870,3.43,26
+Senior Data Analyst,redshift,817,24870,3.29,27
+Senior Data Analyst,java,763,24870,3.07,28
+Senior Data Analyst,gcp,749,24870,3.01,29
+Senior Data Analyst,spss,695,24870,2.79,30
+Senior Data Analyst,git,680,24870,2.73,31
+Senior Data Analyst,ssis,652,24870,2.62,32
+Senior Data Analyst,sharepoint,632,24870,2.54,33
+Senior Data Analyst,airflow,596,24870,2.4,34
+Senior Data Analyst,javascript,573,24870,2.3,35
+Senior Data Analyst,ssrs,556,24870,2.24,36
+Senior Data Analyst,pandas,540,24870,2.17,37
+Senior Data Analyst,outlook,534,24870,2.15,38
+Senior Data Analyst,c,533,24870,2.14,39
+Senior Data Analyst,dax,528,24870,2.12,40
+Senior Data Analyst,mysql,502,24870,2.02,41
+Senior Data Analyst,scala,476,24870,1.91,42
+Senior Data Analyst,microstrategy,462,24870,1.86,43
+Senior Data Analyst,nosql,446,24870,1.79,44
+Senior Data Analyst,cognos,438,24870,1.76,45
+Senior Data Analyst,visio,420,24870,1.69,46
+Senior Data Analyst,mongodb,418,24870,1.68,47
+Senior Data Analyst,confluence,382,24870,1.54,48
+Senior Data Analyst,pyspark,373,24870,1.5,49
+Senior Data Analyst,sheets,362,24870,1.46,50
+Senior Data Analyst,ms access,336,24870,1.35,51
+Senior Data Analyst,github,321,24870,1.29,52
+Senior Data Analyst,express,320,24870,1.29,53
+Senior Data Analyst,t-sql,317,24870,1.27,54
+Senior Data Analyst,postgresql,306,24870,1.23,55
+Senior Data Analyst,numpy,290,24870,1.17,56
+Senior Data Analyst,html,274,24870,1.1,57
+Senior Data Analyst,linux,268,24870,1.08,58
+Senior Data Analyst,jupyter,263,24870,1.06,59
+Senior Data Analyst,windows,261,24870,1.05,60
+Senior Data Analyst,gdpr,252,24870,1.01,61
+Senior Data Analyst,shell,252,24870,1.01,62
+Senior Data Analyst,unix,237,24870,0.95,63
+Senior Data Analyst,kafka,231,24870,0.93,64
+Senior Data Analyst,matlab,222,24870,0.89,65
+Senior Data Analyst,spreadsheet,213,24870,0.86,66
+Senior Data Analyst,firebase,188,24870,0.76,67
+Senior Data Analyst,tensorflow,188,24870,0.76,68
+Senior Data Analyst,c#,185,24870,0.74,69
+Senior Data Analyst,crystal,178,24870,0.72,70
+Senior Data Analyst,scikit-learn,177,24870,0.71,71
+Senior Data Analyst,docker,173,24870,0.7,72
+Senior Data Analyst,c++,172,24870,0.69,73
+Senior Data Analyst,matplotlib,159,24870,0.64,74
+Senior Data Analyst,css,157,24870,0.63,75
+Senior Data Analyst,react,157,24870,0.63,76
+Senior Data Analyst,db2,148,24870,0.6,77
+Senior Data Analyst,splunk,142,24870,0.57,78
+Senior Data Analyst,kubernetes,137,24870,0.55,79
+Senior Data Analyst,visual basic,131,24870,0.53,80
+Senior Data Analyst,slack,127,24870,0.51,81
+Senior Data Analyst,plotly,125,24870,0.5,82
+Senior Data Analyst,pytorch,121,24870,0.49,83
+Senior Data Analyst,ruby,106,24870,0.43,84
+Senior Data Analyst,perl,103,24870,0.41,85
+Senior Data Analyst,phoenix,95,24870,0.38,86
+Senior Data Analyst,atlassian,94,24870,0.38,87
+Senior Data Analyst,bash,90,24870,0.36,88
+Senior Data Analyst,zoom,86,24870,0.35,89
+Senior Data Analyst,swift,85,24870,0.34,90
+Senior Data Analyst,notion,84,24870,0.34,91
+Senior Data Analyst,jenkins,82,24870,0.33,92
+Senior Data Analyst,gitlab,77,24870,0.31,93
+Senior Data Analyst,seaborn,77,24870,0.31,94
+Senior Data Analyst,bitbucket,76,24870,0.31,95
+Senior Data Analyst,elasticsearch,76,24870,0.31,96
+Senior Data Analyst,mongo,75,24870,0.3,97
+Senior Data Analyst,php,74,24870,0.3,98
+Senior Data Analyst,keras,73,24870,0.29,99
+Senior Data Analyst,cassandra,71,24870,0.29,100
+Senior Data Analyst,powershell,71,24870,0.29,101
+Senior Data Analyst,unify,71,24870,0.29,102
+Senior Data Analyst,assembly,66,24870,0.27,103
+Senior Data Analyst,terraform,65,24870,0.26,104
+Senior Data Analyst,vue,62,24870,0.25,105
+Senior Data Analyst,node.js,57,24870,0.23,106
+Senior Data Analyst,angular,54,24870,0.22,107
+Senior Data Analyst,neo4j,53,24870,0.21,108
+Senior Data Analyst,spring,53,24870,0.21,109
+Senior Data Analyst,unity,51,24870,0.21,110
+Senior Data Analyst,jquery,50,24870,0.2,111
+Senior Data Analyst,planner,50,24870,0.2,112
+Senior Data Analyst,watson,47,24870,0.19,113
+Senior Data Analyst,flask,46,24870,0.18,114
+Senior Data Analyst,npm,46,24870,0.18,115
+Senior Data Analyst,terminal,41,24870,0.16,116
+Senior Data Analyst,dynamodb,40,24870,0.16,117
+Senior Data Analyst,chef,38,24870,0.15,118
+Senior Data Analyst,smartsheet,38,24870,0.15,119
+Senior Data Analyst,vmware,36,24870,0.14,120
+Senior Data Analyst,microsoft teams,34,24870,0.14,121
+Senior Data Analyst,ansible,30,24870,0.12,122
+Senior Data Analyst,asana,30,24870,0.12,123
+Senior Data Analyst,asp.net,29,24870,0.12,124
+Senior Data Analyst,cobol,29,24870,0.12,125
+Senior Data Analyst,selenium,27,24870,0.11,126
+Senior Data Analyst,julia,25,24870,0.1,127
+Senior Data Analyst,dplyr,24,24870,0.1,128
+Senior Data Analyst,rshiny,24,24870,0.1,129
+Senior Data Analyst,trello,23,24870,0.09,130
+Senior Data Analyst,twilio,23,24870,0.09,131
+Senior Data Analyst,aurora,22,24870,0.09,132
+Senior Data Analyst,datarobot,22,24870,0.09,133
+Senior Data Analyst,node,22,24870,0.09,134
+Senior Data Analyst,workfront,22,24870,0.09,135
+Senior Data Analyst,no-sql,21,24870,0.08,136
+Senior Data Analyst,redis,20,24870,0.08,137
+Senior Data Analyst,wire,20,24870,0.08,138
+Senior Data Analyst,django,19,24870,0.08,139
+Senior Data Analyst,ggplot2,18,24870,0.07,140
+Senior Data Analyst,puppet,18,24870,0.07,141
+Senior Data Analyst,macos,16,24870,0.06,142
+Senior Data Analyst,typescript,16,24870,0.06,143
+Senior Data Analyst,vb.net,16,24870,0.06,144
+Senior Data Analyst,mariadb,15,24870,0.06,145
+Senior Data Analyst,golang,13,24870,0.05,146
+Senior Data Analyst,ibm cloud,13,24870,0.05,147
+Senior Data Analyst,mxnet,13,24870,0.05,148
+Senior Data Analyst,tidyverse,12,24870,0.05,149
+Senior Data Analyst,clickup,11,24870,0.04,150
+Senior Data Analyst,powerbi,11,24870,0.04,151
+Senior Data Analyst,sqlite,11,24870,0.04,152
+Senior Data Analyst,symphony,11,24870,0.04,153
+Senior Data Analyst,airtable,10,24870,0.04,154
+Senior Data Analyst,opencv,10,24870,0.04,155
+Senior Data Analyst,webex,10,24870,0.04,156
+Senior Data Analyst,wrike,10,24870,0.04,157
+Senior Data Analyst,ringcentral,9,24870,0.04,158
+Senior Data Analyst,sass,9,24870,0.04,159
+Senior Data Analyst,groovy,8,24870,0.03,160
+Senior Data Analyst,nltk,8,24870,0.03,161
+Senior Data Analyst,nuix,7,24870,0.03,162
+Senior Data Analyst,rust,7,24870,0.03,163
+Senior Data Analyst,solidity,7,24870,0.03,164
+Senior Data Analyst,yarn,7,24870,0.03,165
+Senior Data Analyst,cordova,6,24870,0.02,166
+Senior Data Analyst,dart,6,24870,0.02,167
+Senior Data Analyst,flutter,6,24870,0.02,168
+Senior Data Analyst,graphql,6,24870,0.02,169
+Senior Data Analyst,arch,5,24870,0.02,170
+Senior Data Analyst,codecommit,5,24870,0.02,171
+Senior Data Analyst,google chat,5,24870,0.02,172
+Senior Data Analyst,kotlin,5,24870,0.02,173
+Senior Data Analyst,next.js,5,24870,0.02,174
+Senior Data Analyst,qt,5,24870,0.02,175
+Senior Data Analyst,couchbase,4,24870,0.02,176
+Senior Data Analyst,monday.com,4,24870,0.02,177
+Senior Data Analyst,openstack,4,24870,0.02,178
+Senior Data Analyst,delphi,3,24870,0.01,179
+Senior Data Analyst,digitalocean,3,24870,0.01,180
+Senior Data Analyst,fastapi,3,24870,0.01,181
+Senior Data Analyst,firestore,3,24870,0.01,182
+Senior Data Analyst,react.js,3,24870,0.01,183
+Senior Data Analyst,redhat,3,24870,0.01,184
+Senior Data Analyst,svn,3,24870,0.01,185
+Senior Data Analyst,tidyr,3,24870,0.01,186
+Senior Data Analyst,colocation,2,24870,0.01,187
+Senior Data Analyst,electron,2,24870,0.01,188
+Senior Data Analyst,fortran,2,24870,0.01,189
+Senior Data Analyst,hugging face,2,24870,0.01,190
+Senior Data Analyst,mattermost,2,24870,0.01,191
+Senior Data Analyst,ruby on rails,2,24870,0.01,192
+Senior Data Analyst,ubuntu,2,24870,0.01,193
+Senior Data Analyst,vue.js,2,24870,0.01,194
+Senior Data Analyst,apl,1,24870,0.0,195
+Senior Data Analyst,centos,1,24870,0.0,196
+Senior Data Analyst,couchdb,1,24870,0.0,197
+Senior Data Analyst,drupal,1,24870,0.0,198
+Senior Data Analyst,elixir,1,24870,0.0,199
+Senior Data Analyst,heroku,1,24870,0.0,200
+Senior Data Analyst,laravel,1,24870,0.0,201
+Senior Data Analyst,linode,1,24870,0.0,202
+Senior Data Analyst,pascal,1,24870,0.0,203
+Senior Data Analyst,sqlserver,1,24870,0.0,204
+Senior Data Analyst,symfony,1,24870,0.0,205
+Senior Data Analyst,theano,1,24870,0.0,206
+Senior Data Analyst,wsl,1,24870,0.0,207
+Senior Data Engineer,python,28884,41632,69.38,1
+Senior Data Engineer,sql,28594,41632,68.68,2
+Senior Data Engineer,aws,19332,41632,46.44,3
+Senior Data Engineer,azure,16177,41632,38.86,4
+Senior Data Engineer,spark,16046,41632,38.54,5
+Senior Data Engineer,java,10126,41632,24.32,6
+Senior Data Engineer,kafka,9677,41632,23.24,7
+Senior Data Engineer,snowflake,9100,41632,21.86,8
+Senior Data Engineer,airflow,8694,41632,20.88,9
+Senior Data Engineer,scala,8617,41632,20.7,10
+Senior Data Engineer,hadoop,7832,41632,18.81,11
+Senior Data Engineer,databricks,7812,41632,18.76,12
+Senior Data Engineer,nosql,6932,41632,16.65,13
+Senior Data Engineer,redshift,6710,41632,16.12,14
+Senior Data Engineer,gcp,6286,41632,15.1,15
+Senior Data Engineer,kubernetes,4944,41632,11.88,16
+Senior Data Engineer,tableau,4694,41632,11.27,17
+Senior Data Engineer,git,4635,41632,11.13,18
+Senior Data Engineer,docker,4622,41632,11.1,19
+Senior Data Engineer,mongodb,4618,41632,11.09,20
+Senior Data Engineer,pyspark,4168,41632,10.01,21
+Senior Data Engineer,power bi,4146,41632,9.96,22
+Senior Data Engineer,sql server,4133,41632,9.93,23
+Senior Data Engineer,oracle,4043,41632,9.71,24
+Senior Data Engineer,terraform,3589,41632,8.62,25
+Senior Data Engineer,mysql,3332,41632,8.0,26
+Senior Data Engineer,bigquery,3215,41632,7.72,27
+Senior Data Engineer,shell,2934,41632,7.05,28
+Senior Data Engineer,go,2845,41632,6.83,29
+Senior Data Engineer,flow,2682,41632,6.44,30
+Senior Data Engineer,postgresql,2570,41632,6.17,31
+Senior Data Engineer,linux,2559,41632,6.15,32
+Senior Data Engineer,r,2505,41632,6.02,33
+Senior Data Engineer,cassandra,2427,41632,5.83,34
+Senior Data Engineer,ssis,2376,41632,5.71,35
+Senior Data Engineer,jenkins,2291,41632,5.5,36
+Senior Data Engineer,github,2284,41632,5.49,37
+Senior Data Engineer,jira,1875,41632,4.5,38
+Senior Data Engineer,sas,1524,41632,3.66,39
+Senior Data Engineer,c#,1489,41632,3.58,40
+Senior Data Engineer,excel,1471,41632,3.53,41
+Senior Data Engineer,looker,1470,41632,3.53,42
+Senior Data Engineer,pandas,1466,41632,3.52,43
+Senior Data Engineer,dynamodb,1374,41632,3.3,44
+Senior Data Engineer,elasticsearch,1284,41632,3.08,45
+Senior Data Engineer,javascript,1267,41632,3.04,46
+Senior Data Engineer,t-sql,1147,41632,2.76,47
+Senior Data Engineer,mongo,1126,41632,2.7,48
+Senior Data Engineer,unix,1124,41632,2.7,49
+Senior Data Engineer,sap,1111,41632,2.67,50
+Senior Data Engineer,gitlab,1010,41632,2.43,51
+Senior Data Engineer,bash,995,41632,2.39,52
+Senior Data Engineer,c++,927,41632,2.23,53
+Senior Data Engineer,confluence,893,41632,2.14,54
+Senior Data Engineer,ansible,877,41632,2.11,55
+Senior Data Engineer,redis,825,41632,1.98,56
+Senior Data Engineer,powershell,794,41632,1.91,57
+Senior Data Engineer,windows,766,41632,1.84,58
+Senior Data Engineer,qlik,747,41632,1.79,59
+Senior Data Engineer,ssrs,715,41632,1.72,60
+Senior Data Engineer,numpy,689,41632,1.65,61
+Senior Data Engineer,c,685,41632,1.65,62
+Senior Data Engineer,ruby,658,41632,1.58,63
+Senior Data Engineer,gdpr,645,41632,1.55,64
+Senior Data Engineer,tensorflow,611,41632,1.47,65
+Senior Data Engineer,react,597,41632,1.43,66
+Senior Data Engineer,aurora,592,41632,1.42,67
+Senior Data Engineer,word,566,41632,1.36,68
+Senior Data Engineer,dax,560,41632,1.35,69
+Senior Data Engineer,golang,541,41632,1.3,70
+Senior Data Engineer,jupyter,535,41632,1.29,71
+Senior Data Engineer,bitbucket,533,41632,1.28,72
+Senior Data Engineer,spring,521,41632,1.25,73
+Senior Data Engineer,db2,478,41632,1.15,74
+Senior Data Engineer,alteryx,467,41632,1.12,75
+Senior Data Engineer,express,433,41632,1.04,76
+Senior Data Engineer,typescript,433,41632,1.04,77
+Senior Data Engineer,no-sql,411,41632,0.99,78
+Senior Data Engineer,pytorch,405,41632,0.97,79
+Senior Data Engineer,neo4j,366,41632,0.88,80
+Senior Data Engineer,splunk,337,41632,0.81,81
+Senior Data Engineer,flask,330,41632,0.79,82
+Senior Data Engineer,graphql,323,41632,0.78,83
+Senior Data Engineer,perl,317,41632,0.76,84
+Senior Data Engineer,scikit-learn,314,41632,0.75,85
+Senior Data Engineer,yarn,313,41632,0.75,86
+Senior Data Engineer,angular,303,41632,0.73,87
+Senior Data Engineer,kotlin,286,41632,0.69,88
+Senior Data Engineer,html,285,41632,0.68,89
+Senior Data Engineer,chef,280,41632,0.67,90
+Senior Data Engineer,microstrategy,274,41632,0.66,91
+Senior Data Engineer,cognos,269,41632,0.65,92
+Senior Data Engineer,node.js,269,41632,0.65,93
+Senior Data Engineer,rust,260,41632,0.62,94
+Senior Data Engineer,django,250,41632,0.6,95
+Senior Data Engineer,slack,246,41632,0.59,96
+Senior Data Engineer,css,242,41632,0.58,97
+Senior Data Engineer,atlassian,219,41632,0.53,98
+Senior Data Engineer,keras,219,41632,0.53,99
+Senior Data Engineer,puppet,216,41632,0.52,100
+Senior Data Engineer,fastapi,198,41632,0.48,101
+Senior Data Engineer,powerpoint,195,41632,0.47,102
+Senior Data Engineer,sharepoint,174,41632,0.42,103
+Senior Data Engineer,unity,174,41632,0.42,104
+Senior Data Engineer,vmware,168,41632,0.4,105
+Senior Data Engineer,php,166,41632,0.4,106
+Senior Data Engineer,selenium,164,41632,0.39,107
+Senior Data Engineer,node,147,41632,0.35,108
+Senior Data Engineer,unify,140,41632,0.34,109
+Senior Data Engineer,matlab,134,41632,0.32,110
+Senior Data Engineer,visio,132,41632,0.32,111
+Senior Data Engineer,matplotlib,130,41632,0.31,112
+Senior Data Engineer,outlook,126,41632,0.3,113
+Senior Data Engineer,zoom,122,41632,0.29,114
+Senior Data Engineer,mariadb,121,41632,0.29,115
+Senior Data Engineer,svn,119,41632,0.29,116
+Senior Data Engineer,notion,110,41632,0.26,117
+Senior Data Engineer,swift,105,41632,0.25,118
+Senior Data Engineer,vue,96,41632,0.23,119
+Senior Data Engineer,pulumi,87,41632,0.21,120
+Senior Data Engineer,firebase,84,41632,0.2,121
+Senior Data Engineer,phoenix,83,41632,0.2,122
+Senior Data Engineer,asp.net,81,41632,0.19,123
+Senior Data Engineer,groovy,77,41632,0.18,124
+Senior Data Engineer,crystal,75,41632,0.18,125
+Senior Data Engineer,vba,75,41632,0.18,126
+Senior Data Engineer,assembly,74,41632,0.18,127
+Senior Data Engineer,redhat,69,41632,0.17,128
+Senior Data Engineer,seaborn,68,41632,0.16,129
+Senior Data Engineer,spss,67,41632,0.16,130
+Senior Data Engineer,terminal,67,41632,0.16,131
+Senior Data Engineer,couchbase,66,41632,0.16,132
+Senior Data Engineer,ubuntu,63,41632,0.15,133
+Senior Data Engineer,ibm cloud,58,41632,0.14,134
+Senior Data Engineer,plotly,56,41632,0.13,135
+Senior Data Engineer,firestore,55,41632,0.13,136
+Senior Data Engineer,jquery,51,41632,0.12,137
+Senior Data Engineer,openstack,46,41632,0.11,138
+Senior Data Engineer,react.js,45,41632,0.11,139
+Senior Data Engineer,julia,44,41632,0.11,140
+Senior Data Engineer,ruby on rails,42,41632,0.1,141
+Senior Data Engineer,sheets,42,41632,0.1,142
+Senior Data Engineer,vue.js,42,41632,0.1,143
+Senior Data Engineer,trello,38,41632,0.09,144
+Senior Data Engineer,couchdb,37,41632,0.09,145
+Senior Data Engineer,colocation,34,41632,0.08,146
+Senior Data Engineer,wire,34,41632,0.08,147
+Senior Data Engineer,opencv,33,41632,0.08,148
+Senior Data Engineer,centos,32,41632,0.08,149
+Senior Data Engineer,planner,32,41632,0.08,150
+Senior Data Engineer,visual basic,32,41632,0.08,151
+Senior Data Engineer,codecommit,31,41632,0.07,152
+Senior Data Engineer,asana,30,41632,0.07,153
+Senior Data Engineer,macos,30,41632,0.07,154
+Senior Data Engineer,clojure,29,41632,0.07,155
+Senior Data Engineer,flutter,29,41632,0.07,156
+Senior Data Engineer,sqlite,28,41632,0.07,157
+Senior Data Engineer,vb.net,28,41632,0.07,158
+Senior Data Engineer,mxnet,26,41632,0.06,159
+Senior Data Engineer,haskell,24,41632,0.06,160
+Senior Data Engineer,spreadsheet,24,41632,0.06,161
+Senior Data Engineer,asp.net core,23,41632,0.06,162
+Senior Data Engineer,f#,23,41632,0.06,163
+Senior Data Engineer,heroku,23,41632,0.06,164
+Senior Data Engineer,next.js,23,41632,0.06,165
+Senior Data Engineer,cobol,22,41632,0.05,166
+Senior Data Engineer,microsoft teams,22,41632,0.05,167
+Senior Data Engineer,nltk,22,41632,0.05,168
+Senior Data Engineer,sass,22,41632,0.05,169
+Senior Data Engineer,erlang,21,41632,0.05,170
+Senior Data Engineer,airtable,20,41632,0.05,171
+Senior Data Engineer,symphony,20,41632,0.05,172
+Senior Data Engineer,angular.js,19,41632,0.05,173
+Senior Data Engineer,dart,19,41632,0.05,174
+Senior Data Engineer,ms access,18,41632,0.04,175
+Senior Data Engineer,unreal,18,41632,0.04,176
+Senior Data Engineer,arch,17,41632,0.04,177
+Senior Data Engineer,elixir,17,41632,0.04,178
+Senior Data Engineer,drupal,16,41632,0.04,179
+Senior Data Engineer,delphi,15,41632,0.04,180
+Senior Data Engineer,lua,15,41632,0.04,181
+Senior Data Engineer,npm,13,41632,0.03,182
+Senior Data Engineer,twilio,13,41632,0.03,183
+Senior Data Engineer,watson,13,41632,0.03,184
+Senior Data Engineer,rshiny,12,41632,0.03,185
+Senior Data Engineer,clickup,11,41632,0.03,186
+Senior Data Engineer,hugging face,11,41632,0.03,187
+Senior Data Engineer,laravel,11,41632,0.03,188
+Senior Data Engineer,debian,10,41632,0.02,189
+Senior Data Engineer,mattermost,10,41632,0.02,190
+Senior Data Engineer,ringcentral,10,41632,0.02,191
+Senior Data Engineer,smartsheet,10,41632,0.02,192
+Senior Data Engineer,dplyr,9,41632,0.02,193
+Senior Data Engineer,ovh,9,41632,0.02,194
+Senior Data Engineer,tidyverse,9,41632,0.02,195
+Senior Data Engineer,ggplot2,8,41632,0.02,196
+Senior Data Engineer,solidity,8,41632,0.02,197
+Senior Data Engineer,datarobot,7,41632,0.02,198
+Senior Data Engineer,theano,7,41632,0.02,199
+Senior Data Engineer,digitalocean,6,41632,0.01,200
+Senior Data Engineer,gatsby,6,41632,0.01,201
+Senior Data Engineer,lisp,6,41632,0.01,202
+Senior Data Engineer,powerbi,6,41632,0.01,203
+Senior Data Engineer,suse,6,41632,0.01,204
+Senior Data Engineer,play framework,5,41632,0.01,205
+Senior Data Engineer,sqlserver,5,41632,0.01,206
+Senior Data Engineer,svelte,4,41632,0.01,207
+Senior Data Engineer,capacitor,3,41632,0.01,208
+Senior Data Engineer,linode,3,41632,0.01,209
+Senior Data Engineer,nuxt.js,3,41632,0.01,210
+Senior Data Engineer,qt,3,41632,0.01,211
+Senior Data Engineer,xamarin,3,41632,0.01,212
+Senior Data Engineer,apl,2,41632,0.0,213
+Senior Data Engineer,blazor,2,41632,0.0,214
+Senior Data Engineer,electron,2,41632,0.0,215
+Senior Data Engineer,fortran,2,41632,0.0,216
+Senior Data Engineer,google chat,2,41632,0.0,217
+Senior Data Engineer,ionic,2,41632,0.0,218
+Senior Data Engineer,monday.com,2,41632,0.0,219
+Senior Data Engineer,nuix,2,41632,0.0,220
+Senior Data Engineer,objective-c,2,41632,0.0,221
+Senior Data Engineer,webex,2,41632,0.0,222
+Senior Data Engineer,wsl,2,41632,0.0,223
+Senior Data Engineer,cordova,1,41632,0.0,224
+Senior Data Engineer,ocaml,1,41632,0.0,225
+Senior Data Engineer,symfony,1,41632,0.0,226
+Senior Data Scientist,python,25915,32076,80.79,1
+Senior Data Scientist,sql,18605,32076,58.0,2
+Senior Data Scientist,r,12724,32076,39.67,3
+Senior Data Scientist,aws,7448,32076,23.22,4
+Senior Data Scientist,spark,6617,32076,20.63,5
+Senior Data Scientist,sas,6266,32076,19.53,6
+Senior Data Scientist,tableau,5944,32076,18.53,7
+Senior Data Scientist,azure,5518,32076,17.2,8
+Senior Data Scientist,tensorflow,5047,32076,15.73,9
+Senior Data Scientist,pytorch,4374,32076,13.64,10
+Senior Data Scientist,pandas,3603,32076,11.23,11
+Senior Data Scientist,hadoop,3520,32076,10.97,12
+Senior Data Scientist,excel,3273,32076,10.2,13
+Senior Data Scientist,scikit-learn,3234,32076,10.08,14
+Senior Data Scientist,java,3128,32076,9.75,15
+Senior Data Scientist,git,2953,32076,9.21,16
+Senior Data Scientist,scala,2844,32076,8.87,17
+Senior Data Scientist,power bi,2780,32076,8.67,18
+Senior Data Scientist,gcp,2611,32076,8.14,19
+Senior Data Scientist,numpy,2506,32076,7.81,20
+Senior Data Scientist,databricks,2263,32076,7.06,21
+Senior Data Scientist,go,2096,32076,6.53,22
+Senior Data Scientist,docker,2004,32076,6.25,23
+Senior Data Scientist,snowflake,1889,32076,5.89,24
+Senior Data Scientist,keras,1872,32076,5.84,25
+Senior Data Scientist,pyspark,1841,32076,5.74,26
+Senior Data Scientist,nosql,1686,32076,5.26,27
+Senior Data Scientist,airflow,1403,32076,4.37,28
+Senior Data Scientist,kubernetes,1327,32076,4.14,29
+Senior Data Scientist,looker,1318,32076,4.11,30
+Senior Data Scientist,c++,1276,32076,3.98,31
+Senior Data Scientist,flow,1266,32076,3.95,32
+Senior Data Scientist,matplotlib,1172,32076,3.65,33
+Senior Data Scientist,mongodb,1164,32076,3.63,34
+Senior Data Scientist,oracle,1157,32076,3.61,35
+Senior Data Scientist,linux,1109,32076,3.46,36
+Senior Data Scientist,matlab,1087,32076,3.39,37
+Senior Data Scientist,bigquery,1065,32076,3.32,38
+Senior Data Scientist,word,984,32076,3.07,39
+Senior Data Scientist,github,967,32076,3.01,40
+Senior Data Scientist,jupyter,964,32076,3.01,41
+Senior Data Scientist,powerpoint,945,32076,2.95,42
+Senior Data Scientist,redshift,880,32076,2.74,43
+Senior Data Scientist,kafka,873,32076,2.72,44
+Senior Data Scientist,sql server,866,32076,2.7,45
+Senior Data Scientist,c,842,32076,2.63,46
+Senior Data Scientist,javascript,790,32076,2.46,47
+Senior Data Scientist,mysql,726,32076,2.26,48
+Senior Data Scientist,sap,718,32076,2.24,49
+Senior Data Scientist,jira,716,32076,2.23,50
+Senior Data Scientist,qlik,657,32076,2.05,51
+Senior Data Scientist,plotly,573,32076,1.79,52
+Senior Data Scientist,spss,545,32076,1.7,53
+Senior Data Scientist,postgresql,535,32076,1.67,54
+Senior Data Scientist,windows,523,32076,1.63,55
+Senior Data Scientist,c#,503,32076,1.57,56
+Senior Data Scientist,seaborn,483,32076,1.51,57
+Senior Data Scientist,jenkins,471,32076,1.47,58
+Senior Data Scientist,express,433,32076,1.35,59
+Senior Data Scientist,alteryx,430,32076,1.34,60
+Senior Data Scientist,nltk,426,32076,1.33,61
+Senior Data Scientist,elasticsearch,382,32076,1.19,62
+Senior Data Scientist,shell,380,32076,1.18,63
+Senior Data Scientist,flask,326,32076,1.02,64
+Senior Data Scientist,confluence,323,32076,1.01,65
+Senior Data Scientist,opencv,311,32076,0.97,66
+Senior Data Scientist,gitlab,299,32076,0.93,67
+Senior Data Scientist,bash,289,32076,0.9,68
+Senior Data Scientist,unix,288,32076,0.9,69
+Senior Data Scientist,outlook,265,32076,0.83,70
+Senior Data Scientist,julia,264,32076,0.82,71
+Senior Data Scientist,gdpr,261,32076,0.81,72
+Senior Data Scientist,cassandra,250,32076,0.78,73
+Senior Data Scientist,hugging face,242,32076,0.75,74
+Senior Data Scientist,ssis,234,32076,0.73,75
+Senior Data Scientist,terraform,230,32076,0.72,76
+Senior Data Scientist,vba,224,32076,0.7,77
+Senior Data Scientist,splunk,220,32076,0.69,78
+Senior Data Scientist,html,217,32076,0.68,79
+Senior Data Scientist,ruby,214,32076,0.67,80
+Senior Data Scientist,neo4j,213,32076,0.66,81
+Senior Data Scientist,mxnet,204,32076,0.64,82
+Senior Data Scientist,react,204,32076,0.64,83
+Senior Data Scientist,ggplot2,194,32076,0.6,84
+Senior Data Scientist,redis,174,32076,0.54,85
+Senior Data Scientist,microstrategy,166,32076,0.52,86
+Senior Data Scientist,dax,165,32076,0.51,87
+Senior Data Scientist,spring,164,32076,0.51,88
+Senior Data Scientist,theano,162,32076,0.51,89
+Senior Data Scientist,bitbucket,157,32076,0.49,90
+Senior Data Scientist,django,148,32076,0.46,91
+Senior Data Scientist,ssrs,148,32076,0.46,92
+Senior Data Scientist,perl,147,32076,0.46,93
+Senior Data Scientist,fastapi,143,32076,0.45,94
+Senior Data Scientist,t-sql,137,32076,0.43,95
+Senior Data Scientist,css,135,32076,0.42,96
+Senior Data Scientist,golang,132,32076,0.41,97
+Senior Data Scientist,no-sql,129,32076,0.4,98
+Senior Data Scientist,sharepoint,127,32076,0.4,99
+Senior Data Scientist,atlassian,123,32076,0.38,100
+Senior Data Scientist,slack,113,32076,0.35,101
+Senior Data Scientist,cognos,104,32076,0.32,102
+Senior Data Scientist,angular,101,32076,0.31,103
+Senior Data Scientist,chef,99,32076,0.31,104
+Senior Data Scientist,dynamodb,92,32076,0.29,105
+Senior Data Scientist,tidyverse,91,32076,0.28,106
+Senior Data Scientist,visual basic,90,32076,0.28,107
+Senior Data Scientist,vue,88,32076,0.27,108
+Senior Data Scientist,db2,85,32076,0.26,109
+Senior Data Scientist,dplyr,83,32076,0.26,110
+Senior Data Scientist,notion,83,32076,0.26,111
+Senior Data Scientist,swift,82,32076,0.26,112
+Senior Data Scientist,watson,80,32076,0.25,113
+Senior Data Scientist,zoom,79,32076,0.25,114
+Senior Data Scientist,rust,76,32076,0.24,115
+Senior Data Scientist,terminal,76,32076,0.24,116
+Senior Data Scientist,php,75,32076,0.23,117
+Senior Data Scientist,rshiny,75,32076,0.23,118
+Senior Data Scientist,sheets,75,32076,0.23,119
+Senior Data Scientist,spreadsheet,75,32076,0.23,120
+Senior Data Scientist,ibm cloud,74,32076,0.23,121
+Senior Data Scientist,datarobot,71,32076,0.22,122
+Senior Data Scientist,phoenix,71,32076,0.22,123
+Senior Data Scientist,visio,70,32076,0.22,124
+Senior Data Scientist,unity,69,32076,0.22,125
+Senior Data Scientist,powershell,65,32076,0.2,126
+Senior Data Scientist,jquery,64,32076,0.2,127
+Senior Data Scientist,mongo,63,32076,0.2,128
+Senior Data Scientist,ansible,62,32076,0.19,129
+Senior Data Scientist,svn,62,32076,0.19,130
+Senior Data Scientist,yarn,61,32076,0.19,131
+Senior Data Scientist,aurora,55,32076,0.17,132
+Senior Data Scientist,selenium,54,32076,0.17,133
+Senior Data Scientist,node,51,32076,0.16,134
+Senior Data Scientist,typescript,50,32076,0.16,135
+Senior Data Scientist,crystal,49,32076,0.15,136
+Senior Data Scientist,kotlin,48,32076,0.15,137
+Senior Data Scientist,assembly,47,32076,0.15,138
+Senior Data Scientist,node.js,46,32076,0.14,139
+Senior Data Scientist,ms access,45,32076,0.14,140
+Senior Data Scientist,firebase,44,32076,0.14,141
+Senior Data Scientist,unify,40,32076,0.12,142
+Senior Data Scientist,vmware,39,32076,0.12,143
+Senior Data Scientist,macos,38,32076,0.12,144
+Senior Data Scientist,graphql,37,32076,0.12,145
+Senior Data Scientist,twilio,36,32076,0.11,146
+Senior Data Scientist,symphony,32,32076,0.1,147
+Senior Data Scientist,sqlite,31,32076,0.1,148
+Senior Data Scientist,planner,30,32076,0.09,149
+Senior Data Scientist,fortran,27,32076,0.08,150
+Senior Data Scientist,arch,25,32076,0.08,151
+Senior Data Scientist,ubuntu,24,32076,0.07,152
+Senior Data Scientist,centos,22,32076,0.07,153
+Senior Data Scientist,codecommit,21,32076,0.07,154
+Senior Data Scientist,unreal,20,32076,0.06,155
+Senior Data Scientist,electron,19,32076,0.06,156
+Senior Data Scientist,openstack,19,32076,0.06,157
+Senior Data Scientist,solidity,18,32076,0.06,158
+Senior Data Scientist,tidyr,18,32076,0.06,159
+Senior Data Scientist,groovy,17,32076,0.05,160
+Senior Data Scientist,mlr,17,32076,0.05,161
+Senior Data Scientist,digitalocean,16,32076,0.05,162
+Senior Data Scientist,trello,16,32076,0.05,163
+Senior Data Scientist,flutter,15,32076,0.05,164
+Senior Data Scientist,wsl,14,32076,0.04,165
+Senior Data Scientist,fedora,13,32076,0.04,166
+Senior Data Scientist,clickup,12,32076,0.04,167
+Senior Data Scientist,microsoft teams,12,32076,0.04,168
+Senior Data Scientist,asana,11,32076,0.03,169
+Senior Data Scientist,asp.net,11,32076,0.03,170
+Senior Data Scientist,couchbase,11,32076,0.03,171
+Senior Data Scientist,haskell,11,32076,0.03,172
+Senior Data Scientist,npm,11,32076,0.03,173
+Senior Data Scientist,airtable,10,32076,0.03,174
+Senior Data Scientist,cordova,10,32076,0.03,175
+Senior Data Scientist,redhat,10,32076,0.03,176
+Senior Data Scientist,ringcentral,10,32076,0.03,177
+Senior Data Scientist,vb.net,9,32076,0.03,178
+Senior Data Scientist,couchdb,7,32076,0.02,179
+Senior Data Scientist,drupal,7,32076,0.02,180
+Senior Data Scientist,monday.com,7,32076,0.02,181
+Senior Data Scientist,puppet,7,32076,0.02,182
+Senior Data Scientist,react.js,7,32076,0.02,183
+Senior Data Scientist,ruby on rails,7,32076,0.02,184
+Senior Data Scientist,wire,7,32076,0.02,185
+Senior Data Scientist,mariadb,6,32076,0.02,186
+Senior Data Scientist,powerbi,6,32076,0.02,187
+Senior Data Scientist,sass,6,32076,0.02,188
+Senior Data Scientist,vue.js,6,32076,0.02,189
+Senior Data Scientist,apl,5,32076,0.02,190
+Senior Data Scientist,clojure,5,32076,0.02,191
+Senior Data Scientist,dart,5,32076,0.02,192
+Senior Data Scientist,dlib,5,32076,0.02,193
+Senior Data Scientist,firestore,5,32076,0.02,194
+Senior Data Scientist,smartsheet,5,32076,0.02,195
+Senior Data Scientist,cobol,4,32076,0.01,196
+Senior Data Scientist,qt,4,32076,0.01,197
+Senior Data Scientist,lua,3,32076,0.01,198
+Senior Data Scientist,ovh,3,32076,0.01,199
+Senior Data Scientist,asp.net core,2,32076,0.01,200
+Senior Data Scientist,debian,2,32076,0.01,201
+Senior Data Scientist,elixir,2,32076,0.01,202
+Senior Data Scientist,ionic,2,32076,0.01,203
+Senior Data Scientist,laravel,2,32076,0.01,204
+Senior Data Scientist,mlpack,2,32076,0.01,205
+Senior Data Scientist,nuix,2,32076,0.01,206
+Senior Data Scientist,pulumi,2,32076,0.01,207
+Senior Data Scientist,sqlserver,2,32076,0.01,208
+Senior Data Scientist,delphi,1,32076,0.0,209
+Senior Data Scientist,kali,1,32076,0.0,210
+Senior Data Scientist,objective-c,1,32076,0.0,211
+Senior Data Scientist,shogun,1,32076,0.0,212
+Senior Data Scientist,symfony,1,32076,0.0,213
+Senior Data Scientist,webex,1,32076,0.0,214
+Senior Data Scientist,wrike,1,32076,0.0,215
+Software Engineer,python,15254,37668,40.5,1
+Software Engineer,sql,12341,37668,32.76,2
+Software Engineer,aws,10446,37668,27.73,3
+Software Engineer,java,9859,37668,26.17,4
+Software Engineer,azure,7103,37668,18.86,5
+Software Engineer,kubernetes,6624,37668,17.59,6
+Software Engineer,docker,6314,37668,16.76,7
+Software Engineer,linux,5537,37668,14.7,8
+Software Engineer,javascript,5026,37668,13.34,9
+Software Engineer,git,4650,37668,12.34,10
+Software Engineer,go,3933,37668,10.44,11
+Software Engineer,mongodb,3700,37668,9.82,12
+Software Engineer,kafka,3659,37668,9.71,13
+Software Engineer,react,3547,37668,9.42,14
+Software Engineer,spark,3501,37668,9.29,15
+Software Engineer,gcp,3288,37668,8.73,16
+Software Engineer,c#,3134,37668,8.32,17
+Software Engineer,c++,3076,37668,8.17,18
+Software Engineer,terraform,2908,37668,7.72,19
+Software Engineer,jenkins,2871,37668,7.62,20
+Software Engineer,oracle,2864,37668,7.6,21
+Software Engineer,nosql,2692,37668,7.15,22
+Software Engineer,windows,2661,37668,7.06,23
+Software Engineer,excel,2618,37668,6.95,24
+Software Engineer,typescript,2601,37668,6.91,25
+Software Engineer,mysql,2518,37668,6.68,26
+Software Engineer,postgresql,2383,37668,6.33,27
+Software Engineer,scala,2291,37668,6.08,28
+Software Engineer,ruby,2282,37668,6.06,29
+Software Engineer,github,2159,37668,5.73,30
+Software Engineer,spring,2047,37668,5.43,31
+Software Engineer,jira,2046,37668,5.43,32
+Software Engineer,angular,2021,37668,5.37,33
+Software Engineer,sql server,1913,37668,5.08,34
+Software Engineer,hadoop,1809,37668,4.8,35
+Software Engineer,tableau,1793,37668,4.76,36
+Software Engineer,ansible,1782,37668,4.73,37
+Software Engineer,c,1717,37668,4.56,38
+Software Engineer,html,1710,37668,4.54,39
+Software Engineer,css,1706,37668,4.53,40
+Software Engineer,flow,1695,37668,4.5,41
+Software Engineer,snowflake,1530,37668,4.06,42
+Software Engineer,shell,1521,37668,4.04,43
+Software Engineer,redis,1457,37668,3.87,44
+Software Engineer,bash,1425,37668,3.78,45
+Software Engineer,power bi,1409,37668,3.74,46
+Software Engineer,airflow,1397,37668,3.71,47
+Software Engineer,golang,1380,37668,3.66,48
+Software Engineer,gitlab,1346,37668,3.57,49
+Software Engineer,elasticsearch,1333,37668,3.54,50
+Software Engineer,r,1247,37668,3.31,51
+Software Engineer,unix,1132,37668,3.01,52
+Software Engineer,databricks,1127,37668,2.99,53
+Software Engineer,node.js,1102,37668,2.93,54
+Software Engineer,sap,1088,37668,2.89,55
+Software Engineer,confluence,1003,37668,2.66,56
+Software Engineer,powershell,992,37668,2.63,57
+Software Engineer,django,981,37668,2.6,58
+Software Engineer,php,971,37668,2.58,59
+Software Engineer,sas,930,37668,2.47,60
+Software Engineer,kotlin,928,37668,2.46,61
+Software Engineer,graphql,897,37668,2.38,62
+Software Engineer,word,897,37668,2.38,63
+Software Engineer,vmware,834,37668,2.21,64
+Software Engineer,bigquery,814,37668,2.16,65
+Software Engineer,redshift,804,37668,2.13,66
+Software Engineer,dynamodb,736,37668,1.95,67
+Software Engineer,cassandra,715,37668,1.9,68
+Software Engineer,pandas,711,37668,1.89,69
+Software Engineer,flask,675,37668,1.79,70
+Software Engineer,splunk,673,37668,1.79,71
+Software Engineer,express,658,37668,1.75,72
+Software Engineer,tensorflow,644,37668,1.71,73
+Software Engineer,perl,621,37668,1.65,74
+Software Engineer,node,612,37668,1.62,75
+Software Engineer,bitbucket,582,37668,1.55,76
+Software Engineer,pytorch,543,37668,1.44,77
+Software Engineer,rust,530,37668,1.41,78
+Software Engineer,selenium,524,37668,1.39,79
+Software Engineer,ssis,511,37668,1.36,80
+Software Engineer,powerpoint,501,37668,1.33,81
+Software Engineer,puppet,489,37668,1.3,82
+Software Engineer,pyspark,485,37668,1.29,83
+Software Engineer,ubuntu,470,37668,1.25,84
+Software Engineer,chef,464,37668,1.23,85
+Software Engineer,vue,459,37668,1.22,86
+Software Engineer,jquery,455,37668,1.21,87
+Software Engineer,asp.net,454,37668,1.21,88
+Software Engineer,numpy,432,37668,1.15,89
+Software Engineer,sharepoint,424,37668,1.13,90
+Software Engineer,slack,423,37668,1.12,91
+Software Engineer,swift,418,37668,1.11,92
+Software Engineer,looker,406,37668,1.08,93
+Software Engineer,outlook,379,37668,1.01,94
+Software Engineer,fastapi,371,37668,0.98,95
+Software Engineer,atlassian,354,37668,0.94,96
+Software Engineer,gdpr,344,37668,0.91,97
+Software Engineer,matlab,343,37668,0.91,98
+Software Engineer,react.js,325,37668,0.86,99
+Software Engineer,t-sql,323,37668,0.86,100
+Software Engineer,ruby on rails,319,37668,0.85,101
+Software Engineer,mongo,296,37668,0.79,102
+Software Engineer,openstack,285,37668,0.76,103
+Software Engineer,groovy,276,37668,0.73,104
+Software Engineer,ssrs,273,37668,0.72,105
+Software Engineer,vue.js,268,37668,0.71,106
+Software Engineer,qlik,264,37668,0.7,107
+Software Engineer,dax,263,37668,0.7,108
+Software Engineer,scikit-learn,255,37668,0.68,109
+Software Engineer,assembly,242,37668,0.64,110
+Software Engineer,db2,234,37668,0.62,111
+Software Engineer,firebase,232,37668,0.62,112
+Software Engineer,zoom,229,37668,0.61,113
+Software Engineer,jupyter,222,37668,0.59,114
+Software Engineer,aurora,217,37668,0.58,115
+Software Engineer,svn,208,37668,0.55,116
+Software Engineer,redhat,205,37668,0.54,117
+Software Engineer,sheets,195,37668,0.52,118
+Software Engineer,neo4j,191,37668,0.51,119
+Software Engineer,no-sql,187,37668,0.5,120
+Software Engineer,macos,186,37668,0.49,121
+Software Engineer,keras,179,37668,0.48,122
+Software Engineer,npm,179,37668,0.48,123
+Software Engineer,sass,179,37668,0.48,124
+Software Engineer,laravel,176,37668,0.47,125
+Software Engineer,vba,176,37668,0.47,126
+Software Engineer,visio,168,37668,0.45,127
+Software Engineer,unity,167,37668,0.44,128
+Software Engineer,centos,164,37668,0.44,129
+Software Engineer,mariadb,164,37668,0.44,130
+Software Engineer,flutter,163,37668,0.43,131
+Software Engineer,debian,159,37668,0.42,132
+Software Engineer,unify,152,37668,0.4,133
+Software Engineer,yarn,145,37668,0.38,134
+Software Engineer,notion,137,37668,0.36,135
+Software Engineer,terminal,134,37668,0.36,136
+Software Engineer,pulumi,132,37668,0.35,137
+Software Engineer,matplotlib,125,37668,0.33,138
+Software Engineer,elixir,117,37668,0.31,139
+Software Engineer,alteryx,115,37668,0.31,140
+Software Engineer,next.js,115,37668,0.31,141
+Software Engineer,opencv,114,37668,0.3,142
+Software Engineer,microstrategy,112,37668,0.3,143
+Software Engineer,cognos,109,37668,0.29,144
+Software Engineer,asp.net core,106,37668,0.28,145
+Software Engineer,vb.net,90,37668,0.24,146
+Software Engineer,objective-c,88,37668,0.23,147
+Software Engineer,qt,86,37668,0.23,148
+Software Engineer,heroku,85,37668,0.23,149
+Software Engineer,crystal,78,37668,0.21,150
+Software Engineer,solidity,77,37668,0.2,151
+Software Engineer,symfony,76,37668,0.2,152
+Software Engineer,visual basic,73,37668,0.19,153
+Software Engineer,clojure,70,37668,0.19,154
+Software Engineer,haskell,69,37668,0.18,155
+Software Engineer,couchbase,68,37668,0.18,156
+Software Engineer,unreal,68,37668,0.18,157
+Software Engineer,microsoft teams,66,37668,0.18,158
+Software Engineer,phoenix,63,37668,0.17,159
+Software Engineer,ibm cloud,62,37668,0.16,160
+Software Engineer,spreadsheet,61,37668,0.16,161
+Software Engineer,plotly,60,37668,0.16,162
+Software Engineer,sqlite,60,37668,0.16,163
+Software Engineer,ionic,58,37668,0.15,164
+Software Engineer,cobol,57,37668,0.15,165
+Software Engineer,svelte,56,37668,0.15,166
+Software Engineer,spss,54,37668,0.14,167
+Software Engineer,ms access,52,37668,0.14,168
+Software Engineer,twilio,51,37668,0.14,169
+Software Engineer,asana,50,37668,0.13,170
+Software Engineer,julia,49,37668,0.13,171
+Software Engineer,lua,49,37668,0.13,172
+Software Engineer,erlang,47,37668,0.12,173
+Software Engineer,datarobot,45,37668,0.12,174
+Software Engineer,electron,44,37668,0.12,175
+Software Engineer,wire,42,37668,0.11,176
+Software Engineer,suse,39,37668,0.1,177
+Software Engineer,nltk,38,37668,0.1,178
+Software Engineer,planner,38,37668,0.1,179
+Software Engineer,dart,37,37668,0.1,180
+Software Engineer,trello,37,37668,0.1,181
+Software Engineer,drupal,36,37668,0.1,182
+Software Engineer,xamarin,35,37668,0.09,183
+Software Engineer,couchdb,33,37668,0.09,184
+Software Engineer,angular.js,30,37668,0.08,185
+Software Engineer,f#,29,37668,0.08,186
+Software Engineer,blazor,28,37668,0.07,187
+Software Engineer,fortran,28,37668,0.07,188
+Software Engineer,play framework,28,37668,0.07,189
+Software Engineer,cordova,27,37668,0.07,190
+Software Engineer,firestore,27,37668,0.07,191
+Software Engineer,mxnet,24,37668,0.06,192
+Software Engineer,arch,23,37668,0.06,193
+Software Engineer,seaborn,23,37668,0.06,194
+Software Engineer,delphi,20,37668,0.05,195
+Software Engineer,monday.com,20,37668,0.05,196
+Software Engineer,fastify,19,37668,0.05,197
+Software Engineer,watson,19,37668,0.05,198
+Software Engineer,ocaml,17,37668,0.05,199
+Software Engineer,webex,17,37668,0.05,200
+Software Engineer,colocation,16,37668,0.04,201
+Software Engineer,smartsheet,15,37668,0.04,202
+Software Engineer,fedora,14,37668,0.04,203
+Software Engineer,symphony,13,37668,0.03,204
+Software Engineer,wsl,13,37668,0.03,205
+Software Engineer,digitalocean,12,37668,0.03,206
+Software Engineer,hugging face,12,37668,0.03,207
+Software Engineer,ovh,12,37668,0.03,208
+Software Engineer,airtable,11,37668,0.03,209
+Software Engineer,codecommit,11,37668,0.03,210
+Software Engineer,tidyverse,10,37668,0.03,211
+Software Engineer,apl,9,37668,0.02,212
+Software Engineer,ember.js,9,37668,0.02,213
+Software Engineer,linode,9,37668,0.02,214
+Software Engineer,clickup,8,37668,0.02,215
+Software Engineer,dplyr,8,37668,0.02,216
+Software Engineer,gatsby,8,37668,0.02,217
+Software Engineer,lisp,8,37668,0.02,218
+Software Engineer,powerbi,8,37668,0.02,219
+Software Engineer,rshiny,8,37668,0.02,220
+Software Engineer,theano,8,37668,0.02,221
+Software Engineer,nuxt.js,6,37668,0.02,222
+Software Engineer,ringcentral,6,37668,0.02,223
+Software Engineer,workfront,6,37668,0.02,224
+Software Engineer,capacitor,4,37668,0.01,225
+Software Engineer,ggplot2,4,37668,0.01,226
+Software Engineer,kali,4,37668,0.01,227
+Software Engineer,pascal,4,37668,0.01,228
+Software Engineer,wrike,4,37668,0.01,229
+Software Engineer,sqlserver,3,37668,0.01,230
+Software Engineer,tidyr,3,37668,0.01,231
+Software Engineer,deno,2,37668,0.01,232
+Software Engineer,mattermost,2,37668,0.01,233
+Software Engineer,asp.netcore,1,37668,0.0,234
+Software Engineer,dlib,1,37668,0.0,235
+Software Engineer,rocketchat,1,37668,0.0,236
+Software Engineer,rubyon rails,1,37668,0.0,237
+Software Engineer,shogun,1,37668,0.0,238
+Software Engineer,visualbasic,1,37668,0.0,239

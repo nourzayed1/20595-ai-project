@@ -1,0 +1,22 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Secrets
+.env
+.env.*
+
+# Local dataset files: the raw dataset is kept locally, not committed
+data/raw/*.csv
+data/derived/*.csv
+data/derived/*.parquet
+data/derived/*.json
+
+# Personal user inputs (profiles typed into the CLI)
+logs/user_inputs/
+*.local.json
+
+# OS noise
+.DS_Store

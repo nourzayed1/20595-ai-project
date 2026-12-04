@@ -1,0 +1,61 @@
+group_id,role,country,rank,skill,postings,usable,pct,top10
+da_us,Data Analyst,United States,1,sql,31252,52611,59.4,True
+da_us,Data Analyst,United States,2,excel,25245,52611,47.98,True
+da_us,Data Analyst,United States,3,tableau,17553,52611,33.36,True
+da_us,Data Analyst,United States,4,python,16778,52611,31.89,True
+da_us,Data Analyst,United States,5,power bi,10669,52611,20.28,True
+da_us,Data Analyst,United States,6,r,10661,52611,20.26,True
+da_us,Data Analyst,United States,7,word,7154,52611,13.6,True
+da_us,Data Analyst,United States,8,powerpoint,6672,52611,12.68,True
+da_us,Data Analyst,United States,9,sas,6084,52611,11.56,True
+da_us,Data Analyst,United States,10,oracle,4745,52611,9.02,True
+da_in,Data Analyst,India,1,sql,2576,4064,63.39,True
+da_in,Data Analyst,India,2,python,1816,4064,44.69,True
+da_in,Data Analyst,India,3,excel,1735,4064,42.69,True
+da_in,Data Analyst,India,4,tableau,1350,4064,33.22,True
+da_in,Data Analyst,India,5,power bi,1047,4064,25.76,True
+da_in,Data Analyst,India,6,r,811,4064,19.96,True
+da_in,Data Analyst,India,7,azure,435,4064,10.7,True
+da_in,Data Analyst,India,8,aws,369,4064,9.08,True
+da_in,Data Analyst,India,9,sas,358,4064,8.81,True
+da_in,Data Analyst,India,10,powerpoint,329,4064,8.1,True
+de_us,Data Engineer,United States,1,sql,19218,26871,71.52,True
+de_us,Data Engineer,United States,2,python,18326,26871,68.2,True
+de_us,Data Engineer,United States,3,aws,12082,26871,44.96,True
+de_us,Data Engineer,United States,4,spark,9168,26871,34.12,True
+de_us,Data Engineer,United States,5,azure,9056,26871,33.7,True
+de_us,Data Engineer,United States,6,java,6973,26871,25.95,True
+de_us,Data Engineer,United States,7,snowflake,6496,26871,24.17,True
+de_us,Data Engineer,United States,8,hadoop,5415,26871,20.15,True
+de_us,Data Engineer,United States,9,kafka,5164,26871,19.22,True
+de_us,Data Engineer,United States,10,scala,5074,26871,18.88,True
+de_in,Data Engineer,India,1,sql,11704,16152,72.46,True
+de_in,Data Engineer,India,2,python,10377,16152,64.25,True
+de_in,Data Engineer,India,3,spark,6504,16152,40.27,True
+de_in,Data Engineer,India,4,aws,6226,16152,38.55,True
+de_in,Data Engineer,India,5,azure,6123,16152,37.91,True
+de_in,Data Engineer,India,6,java,3650,16152,22.6,True
+de_in,Data Engineer,India,7,hadoop,3639,16152,22.53,True
+de_in,Data Engineer,India,8,scala,3334,16152,20.64,True
+de_in,Data Engineer,India,9,databricks,3224,16152,19.96,True
+de_in,Data Engineer,India,10,kafka,3153,16152,19.52,True
+ba_us,Business Analyst,United States,1,sql,3228,5628,57.36,True
+ba_us,Business Analyst,United States,2,excel,2878,5628,51.14,True
+ba_us,Business Analyst,United States,3,tableau,2006,5628,35.64,True
+ba_us,Business Analyst,United States,4,power bi,1418,5628,25.2,True
+ba_us,Business Analyst,United States,5,python,1287,5628,22.87,True
+ba_us,Business Analyst,United States,6,powerpoint,972,5628,17.27,True
+ba_us,Business Analyst,United States,7,r,856,5628,15.21,True
+ba_us,Business Analyst,United States,8,word,815,5628,14.48,True
+ba_us,Business Analyst,United States,9,sas,487,5628,8.65,True
+ba_us,Business Analyst,United States,10,sap,462,5628,8.21,True
+ba_in,Business Analyst,India,1,sql,635,1187,53.5,True
+ba_in,Business Analyst,India,2,excel,528,1187,44.48,True
+ba_in,Business Analyst,India,3,tableau,338,1187,28.48,True
+ba_in,Business Analyst,India,4,python,315,1187,26.54,True
+ba_in,Business Analyst,India,5,power bi,258,1187,21.74,True
+ba_in,Business Analyst,India,6,r,151,1187,12.72,True
+ba_in,Business Analyst,India,7,powerpoint,142,1187,11.96,True
+ba_in,Business Analyst,India,8,azure,117,1187,9.86,True
+ba_in,Business Analyst,India,9,oracle,98,1187,8.26,True
+ba_in,Business Analyst,India,10,flow,96,1187,8.09,True

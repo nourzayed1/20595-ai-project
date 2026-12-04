@@ -1,0 +1,9 @@
+canonical_skill,variants,unique_postings,sum_variant_counts,postings_with_both_variants,overcount
+power bi,power bi | powerbi,98277,98311,34,34
+nosql,nosql | no-sql,47597,47909,312,312
+sql server,sql server | sqlserver,40212,40222,10,10
+ms access,ms access | msaccess,2878,2879,1,1
+visual basic,visual basic | visualbasic,2216,2216,0,0
+hugging face,hugging face | huggingface,984,987,3,3
+ruby on rails,ruby on rails | rubyon rails,617,617,0,0
+asp.net core,asp.net core | asp.netcore,186,187,1,1
